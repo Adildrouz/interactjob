@@ -1,5 +1,61 @@
 [
   {
+    "id": "b31a02fe-0bfe-4fb4-8a41-af55464b0021",
+    "publicationRequestId": "247d9e07-7df2-42af-b723-c469e1a5a038",
+    "title": "OFFRE DE STAGE – LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADIR",
+    "company": "LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADIR",
+    "companyInitials": "LD",
+    "companyColor": "#0891B2",
+    "city": "Agadir",
+    "sector": "Santé",
+    "contractType": "Stage",
+    "description": "OFFRE DE STAGE – LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADIR\n\nNotre laboratoire d’anatomie et de cytologie pathologiques, situé à Agadir, recherche des stagiaires (F) sérieuses, dynamiques et motivées, souhaitant développer leurs compétences et acquérir une expérience pratique dans le domaine de l’anatomopathologie.\n\nMissions et compétences à acquérir :\n\nApprentissage des différentes techniques utilisées en anatomie et cytologie pathologiques.\n\nInitiation aux différentes étapes du traitement des prélèvements anatomopathologiques.\n\nParticipation à la réception, l’identification, l’enregistrement et la vérification des échantillons biologiques.\n\nDécouverte des procédures de traçabilité et de gestion des prélèvements.\n\nFamiliarisation avec les règles d’hygiène, de sécurité et de qualité au laboratoire.\n\nProfil recherché :\n\nFormation en biologie, analyses biomédicales ou techniques de laboratoire.\n\nRésider à Agadir.\n\nSérieuse, dynamique et motivée.\n\nBon esprit d’équipe et sens des responsabilités.\n\nUne première expérience en anatomie pathologique serait un atout.\n\nMotivation et volonté d’apprendre.\n\n📍 Lieu du stage : Agadir\n\n📩 Candidature : Les candidates intéressées sont invitées à envoyer leur CV par message privé.",
+    "requirements": [
+      "Bac+2"
+    ],
+    "salary": null,
+    "contactEmail": "captin4captin@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-11-30",
+    "featured": false,
+    "sponsored": false,
+    "slug": "offre-de-stage-laboratoire-danatomie-pathologique-a-agadir-agadir",
+    "country": "Maroc",
+    "contract_type": "Stage",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-11-30",
+    "date_scraped": "2026-11-30T10:33:54.971Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "OFFRE DE STAGE – LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADI",
+    "meta_description": "Offre emploi : OFFRE DE STAGE – LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADIR chez LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADIR à Agadir. Candidatez mainten",
+    "linkedin_caption": "OFFRE DE STAGE – LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADIR chez LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADIR — Agadir",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "OFFRE DE STAGE – LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADIR",
+      "description": "OFFRE DE STAGE – LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADIR\n\nNotre laboratoire d’anatomie et de cytologie pathologiques, situé à Agadir, recherche des stagiaires (F) sérieuses, dynamiques et motivées, souhaitant développer leurs compétences et acquérir une expérience pratique dans le domaine de l’anatomopathologie.\n\nMissions et compétences à acquérir :\n\nApprentissage des différentes techniques utilisées en anatomie et cytologie pathologiques.\n\nInitiation aux différentes étapes du traitement des prélèvements anatomopathologiques.\n\nParticipation à la réception, l’identification, l’enregistrement et la vérification des échantillons biologiques.\n\nDécouverte des procédures de traçabilité et de gestion des prélèvements.\n\nFamiliarisation avec les règles d’hygiène, de sécurité et de qualité au laboratoire.\n\nProfil recherché :\n\nFormation en biologie, analyses biomédicales ou techniques de laboratoire.\n\nRésider à Agadir.\n\nSérieuse, dynamique et motivée.\n\nBon esprit d’équipe et sens des responsabilités.\n\nUne première expérience en anatomie pathologique serait un atout.\n\nMotivation et volonté d’apprendre.\n\n📍 Lieu du stage : Agadir\n\n📩 Candidature : Les candidates intéressées sont invitées à envoyer leur CV par message privé.",
+      "datePosted": "2026-11-30",
+      "employmentType": "INTERN",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Agadir",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADIR"
+      }
+    }
+  },
+  {
     "id": "8a2d14dd-b2cd-40d8-95b3-9e5f2a5110a5",
     "publicationRequestId": "c52753b3-15f6-4153-8160-1e47466cb16d",
     "title": "Conseiller Commercial BtoB en Téléphonie (H/F)",
