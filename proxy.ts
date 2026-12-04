@@ -1,3 +1,4 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import createMiddleware from "next-intl/middleware";
 import { routing } from "./i18n/routing";
@@ -21,8 +22,7 @@ export default function middleware(req: NextRequest) {
   // Admin pages — custom auth protection, skip next-intl
   if (pathname.startsWith("/admin")) {
     if (pathname === "/admin/login") return NextResponse.next();
-    const session = req.cookies.get("admin_session");
-    if (!session || session.value !== "authenticated") {
+    if (!isAdminRequest(req)) {
       return NextResponse.redirect(new URL("/admin/login", req.url));
     }
     return NextResponse.next();
@@ -30,6 +30,9 @@ export default function middleware(req: NextRequest) {
 
   // API routes — skip next-intl locale routing
   if (pathname.startsWith("/api/")) {
+    if (pathname.startsWith('/api/admin/') && !['/api/admin/auth', '/api/admin/update-stat'].includes(pathname) && !isAdminRequest(req)) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401, headers: { 'Cache-Control': 'no-store' } });
+    }
     return NextResponse.next();
   }
 
@@ -63,5 +66,5 @@ export default function middleware(req: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!_next|_vercel|InteractJob-Logo\\.png|favicon\\.ico|.*\\..*).*)"],
+  matcher: ["/admin/:path*", "/api/admin/:path*", "/((?!_next|_vercel|InteractJob-Logo\\.png|favicon\\.ico|.*\\..*).*)"],
 };

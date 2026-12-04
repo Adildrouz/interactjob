@@ -1,3 +1,4 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { MongoClient, ObjectId } from "mongodb";
 import { promises as fs } from "fs";
@@ -6,7 +7,7 @@ import path from "path";
 const JOBS_PATH = path.join(process.cwd(), "data/jobs.json");
 
 function verifyAuth(req: NextRequest) {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 /**

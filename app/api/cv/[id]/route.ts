@@ -1,3 +1,4 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { MongoClient, ObjectId } from "mongodb";
 import { getEmployerSessionFromRequest } from "@/lib/employer/auth";
@@ -5,8 +6,7 @@ import { connectEmployerDB } from "@/lib/employer/db";
 import { EmployerApplication } from "@/lib/models/EmployerApplication";
 
 function isAdmin(req: NextRequest): boolean {
-  const session = req.cookies.get("admin_session");
-  return session?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 /** An employer may download a CV only if it belongs to an application on one of their own offers. */

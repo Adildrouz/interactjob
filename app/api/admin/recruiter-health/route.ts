@@ -1,10 +1,11 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from 'next/server';
 import { connectDB } from '@/lib/db';
 import { Employer } from '@/lib/models/Employer';
 import { ToolEvent } from '@/lib/models/ToolEvent';
 
 export async function GET(req: NextRequest) {
-  if (req.cookies.get('admin_session')?.value !== 'authenticated') {
+  if (!isAdminRequest(req)) {
     return NextResponse.json({ error: 'Non autorisé' }, { status: 401 });
   }
   try {

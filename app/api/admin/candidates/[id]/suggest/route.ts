@@ -1,3 +1,4 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { connectDB } from "@/lib/db";
 import { Candidate } from "@/lib/models/Candidate";
@@ -7,7 +8,7 @@ import type { Job } from "@/types";
 const SITE_URL = "https://www.interactjob.ma";
 
 function verifyAuth(req: NextRequest): boolean {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 export async function POST(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {

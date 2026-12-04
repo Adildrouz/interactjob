@@ -1,3 +1,4 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { promises as fs } from "fs";
 import path from "path";
@@ -15,8 +16,7 @@ async function readViews(): Promise<Record<string, number>> {
 }
 
 function verifyAuth(req: NextRequest): boolean {
-  const session = req.cookies.get("admin_session");
-  return session?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 export async function GET(req: NextRequest) {
