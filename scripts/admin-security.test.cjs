@@ -96,4 +96,5 @@ test('stats automation requires a configured secret and browser rejects query cr
   const api = load('app/api/admin/update-stat/route.ts', {}, true);
   assert.equal((await api.POST(request(undefined, 'POST'))).status, 401);
   assert.equal((await api.GET({ ...request(), nextUrl: new URL(`https://www.interactjob.ma/api/admin/update-stat?secret=${env.ADMIN_SECRET}`) })).status, 401);
+  assert.equal((await api.GET({ ...request(auth.createAdminSession()), nextUrl: new URL('https://www.interactjob.ma/api/admin/update-stat?value=changed') })).status, 405);
 });
