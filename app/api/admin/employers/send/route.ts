@@ -1,10 +1,11 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { MongoClient, ObjectId } from "mongodb";
 import { sendEmail } from "@/lib/mailer";
 import { excludedFromRecruiterOutreach } from "@/lib/recruiter-policy";
 
 function verifyAuth(req: NextRequest) {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 // ─── Email templates ─────────────────────────────────────────────────────────

@@ -1,9 +1,10 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { MongoClient } from "mongodb";
 import { ALERT_SUBSCRIBERS_COLLECTION, ALERT_EMAIL_LOGS_COLLECTION } from "@/lib/alerts";
 
 function verifyAuth(req: NextRequest): boolean {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 function maskEmail(email: string): string {

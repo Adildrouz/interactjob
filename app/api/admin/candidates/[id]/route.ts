@@ -1,10 +1,11 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import mongoose from "mongoose";
 import { connectDB } from "@/lib/db";
 import { Candidate, type ICandidate } from "@/lib/models/Candidate";
 
 function verifyAuth(req: NextRequest): boolean {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {

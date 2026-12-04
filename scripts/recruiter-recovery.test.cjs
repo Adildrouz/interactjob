@@ -21,6 +21,7 @@ function load(file, mocks = {}, extra = {}) {
       if (name === 'next/server') return { NextResponse: response, after: fn => callbacks.push(fn) };
       if (name === 'crypto') return { randomUUID, randomBytes, createHash: require('node:crypto').createHash };
       if (name === 'path') return path;
+      if (name === '@/lib/admin-auth') return { isAdminRequest: req => req.cookies?.get('admin_session')?.value === 'test-signed-session' };
       if (name in mocks) return mocks[name];
       throw new Error(`Unmocked import: ${name}`);
     },
@@ -128,7 +129,7 @@ test('admin merges durable requests and excludes resolved requests even with a s
     '@/lib/github-data': { githubConfigured: () => true, readJsonFromGithub: async () => { throw Error('bad credentials'); } },
     '@/lib/publication-requests': { publicationRequests: async () => [{ id: 'new', status: 'pending' }, { id: 'resolved', status: 'approved' }] },
   }, { process: { env: { MONGODB_URI: 'mock' }, cwd: () => '/test' } });
-  const res = await api.GET({ cookies: { get: () => ({ value: 'authenticated' }) } });
+  const res = await api.GET({ cookies: { get: () => ({ value: 'test-signed-session' }) } });
   assert.equal(res.status, 200);
   assert.deepEqual(Array.from(res.body.jobs, j => j.id), ['legacy', 'new']);
   assert.ok(res.body.warning);
@@ -164,7 +165,7 @@ test('admin uses live GitHub queue and distinguishes unavailable from empty', as
     '@/lib/github-data': { githubConfigured: () => true, readJsonFromGithub: async () => { if (failed) throw new Error('offline'); return [{ id: 'new-request' }]; } },
     '@/lib/publication-requests': { publicationRequests: async () => [] },
   });
-  const auth = { cookies: { get: () => ({ value: 'authenticated' }) } };
+  const auth = { cookies: { get: () => ({ value: 'test-signed-session' }) } };
   const result = await api.GET(auth);
   assert.equal(result.body.jobs[0].id, 'new-request');
   assert.equal(result.headers['Cache-Control'], 'no-store');
@@ -214,7 +215,7 @@ test('admin approval or rejection cannot wipe queues following a read error', as
       '@/lib/utils': { safeTruncate: text => text },
       '@/lib/publication-requests': { resolvePublicationRequest: async () => {} },
     });
-    const req = { ...request({ job: { ...valid, applicantEmail: valid.contactEmail } }), cookies: { get: () => ({ value: 'authenticated' }) } };
+    const req = { ...request({ job: { ...valid, applicantEmail: valid.contactEmail } }), cookies: { get: () => ({ value: 'test-signed-session' }) } };
     assert.equal((await api.POST(req, { params: Promise.resolve({ id: 'test' }) })).status, 500);
     assert.equal(writes, 0);
   }

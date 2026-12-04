@@ -1,3 +1,4 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { MongoClient } from "mongodb";
 import { sendEmail } from "@/lib/mailer";
@@ -5,7 +6,7 @@ import { ALERT_SUBSCRIBERS_COLLECTION, describeFilters, buildConfirmationEmail, 
 import type { AlertType, AlertFilters } from "@/types/alerts";
 
 function verifyAuth(req: NextRequest): boolean {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 // POST /api/admin/alerts/resend-confirmations — resend the double opt-in

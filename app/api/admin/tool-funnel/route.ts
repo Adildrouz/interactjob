@@ -1,9 +1,10 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { connectDB } from "@/lib/db";
 import { ToolEvent, type ToolName } from "@/lib/models/ToolEvent";
 
 function verifyAuth(req: NextRequest): boolean {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 // ── Funnel definitions (order matters — mirrors the mission's example tables) ──

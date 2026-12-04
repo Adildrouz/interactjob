@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
 import { connectDB } from "@/lib/db";
 import { SiteConfig } from "@/lib/models/SiteConfig";
+import { isAdminRequest } from '@/lib/admin-auth';
 
 const PAGES_WITH_STATS = ["/", "/a-propos", "/en/a-propos", "/ar/a-propos"];
 
@@ -33,12 +34,10 @@ export async function POST(req: NextRequest) {
   return NextResponse.json({ ok: true, key, value, updatedAt: new Date().toISOString() });
 }
 
-// GET — bookmark-friendly for Adil's manual updates
-// Usage: /api/admin/update-stat?secret=XXX&key=linkedin_followers&value=19+000+abonnés
+// Browser access requires a signed session; secrets must never be sent in URLs.
 export async function GET(req: NextRequest) {
   const { searchParams } = req.nextUrl;
-  const secret = searchParams.get("secret") ?? "";
-  if (!isAuthorized(secret)) {
+  if (!isAdminRequest(req)) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 

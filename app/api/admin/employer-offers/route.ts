@@ -1,17 +1,11 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from 'next/server';
 import { connectEmployerDB } from '@/lib/employer/db';
 import { JobOffer, JobOfferStatus } from '@/lib/models/JobOffer';
 import { Employer } from '@/lib/models/Employer';
 import { syncOfferToPublicSite, removeOfferFromPublicSite } from '@/lib/employer/publicSync';
 
-function checkAdmin(req: NextRequest) {
-  if (req.cookies.get('admin_session')?.value === 'authenticated') return true;
-  const auth = req.headers.get('authorization') || '';
-  const b64 = auth.replace('Basic ', '');
-  const decoded = Buffer.from(b64, 'base64').toString();
-  const [, pass] = decoded.split(':');
-  return pass === process.env.ADMIN_PASSWORD;
-}
+function checkAdmin(req: NextRequest) { return isAdminRequest(req); }
 
 export async function GET(req: NextRequest) {
   if (!checkAdmin(req)) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });

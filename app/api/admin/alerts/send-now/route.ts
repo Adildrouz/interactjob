@@ -1,9 +1,10 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { MongoClient } from "mongodb";
 import { runAlertsSenderOnce } from "@/lib/alertsSender";
 
 function verifyAuth(req: NextRequest): boolean {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 // POST /api/admin/alerts/send-now — manually trigger a full sending pass

@@ -1,3 +1,4 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { promises as fs } from "fs";
 import path from "path";
@@ -12,8 +13,7 @@ import { resolvePublicationRequest } from '@/lib/publication-requests';
 const PENDING_PATH = path.join(process.cwd(), PENDING_REL);
 
 function checkAuth(req: NextRequest) {
-  const session = req.cookies.get("admin_session");
-  if (!session || session.value !== "authenticated") {
+  if (!isAdminRequest(req)) {
     return false;
   }
   return true;

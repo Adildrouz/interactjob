@@ -1,8 +1,9 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { sendEmail } from "@/lib/mailer";
 
 function verifyAuth(req: NextRequest): boolean {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 // Deliberately Adil's own inbox, not the generic contact@ alias — this

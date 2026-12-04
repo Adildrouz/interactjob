@@ -1,3 +1,4 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { promises as fs } from "fs";
 import path from "path";
@@ -9,7 +10,7 @@ const JOBS_REL  = "data/jobs.json";
 const JOBS_PATH = path.join(process.cwd(), JOBS_REL);
 
 function verifyAuth(req: NextRequest): boolean {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 function toSlug(title: string, city: string): string {

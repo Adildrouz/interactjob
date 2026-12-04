@@ -1,9 +1,9 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { MongoClient } from "mongodb";
 
 function verifyAuth(req: NextRequest): boolean {
-  const session = req.cookies.get("admin_session");
-  return session?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 function talentPoolCity(city: unknown): string {

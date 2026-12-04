@@ -1,8 +1,9 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import { Filter, MongoClient, ObjectId } from "mongodb";
 
 function verifyAuth(req: NextRequest) {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 // GET — list employers with optional filters

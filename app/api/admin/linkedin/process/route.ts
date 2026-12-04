@@ -1,9 +1,10 @@
+import { isAdminRequest } from "@/lib/admin-auth";
 import { NextRequest, NextResponse } from "next/server";
 import Anthropic from "@anthropic-ai/sdk";
 import { MongoClient, ObjectId } from "mongodb";
 
 function verifyAuth(req: NextRequest) {
-  return req.cookies.get("admin_session")?.value === "authenticated";
+  return isAdminRequest(req);
 }
 
 const SITE_URL = "https://www.interactjob.ma";
