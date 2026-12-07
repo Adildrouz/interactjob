@@ -1,5 +1,68 @@
 [
   {
+    "id": "ba44d59d-21b2-49a2-8393-e2ab465cad8f",
+    "title": "Réceptionniste / Front Desk Agent (H/F)",
+    "company": "Hôtel client d’InteractJob",
+    "companyInitials": "HC",
+    "companyColor": "#7C3AED",
+    "city": "Marrakech",
+    "sector": "Hôtellerie, Restauration & Tourisme",
+    "sectorOther": "",
+    "contractType": "Non précisé",
+    "description": "Un hôtel client d’InteractJob, situé dans la médina de Marrakech, recherche un(e) Réceptionniste / Front Desk Agent pour accueillir une clientèle internationale et contribuer au bon déroulement du séjour. Le nom de l’établissement est confidentiel.\n\nMISSIONS\n\n- Accueillir les voyageurs et assurer les arrivées et les départs.\n- Renseigner les clients sur les activités, événements et lieux à découvrir à Marrakech.\n- Gérer les réservations, les demandes de renseignements et les demandes des clients.\n- Effectuer les encaissements avec rigueur et maintenir un espace de réception organisé.\n- Coordonner le suivi des demandes avec les équipes de ménage et de maintenance.\n- Traiter rapidement les réclamations et contribuer à la satisfaction des clients ainsi qu’à la réputation en ligne de l’établissement.\n- Préparer le buffet du petit-déjeuner.\n- Transmettre les déclarations de police.\n\nCONDITIONS\n\nPoste basé à Marrakech, dans la médina. Flexibilité pour travailler sur différents horaires de journée, y compris les week-ends et les jours fériés. Type de contrat non précisé. Rémunération annoncée : 4 500 à 5 000 DH selon les compétences et l’expérience ; périodicité à confirmer.\n\nUn environnement de travail convivial, collaboratif et international, avec des possibilités de développement personnel et professionnel.\n\nCANDIDATURE\n\nPostulez via le formulaire InteractJob ou envoyez votre CV à contact@interactjob.ma avec l’objet « Réceptionniste – Marrakech ». Les candidatures sont centralisées par InteractJob pour préserver la confidentialité de l’établissement.",
+    "requirements": [
+      "Diplôme de fin d’études secondaires ou équivalent.",
+      "Expérience préalable en service client ; une expérience en hôtellerie est un atout.",
+      "Anglais et français, à l’oral et à l’écrit ; d’autres langues sont un atout.",
+      "Sens de l’accueil, excellente communication et capacité à résoudre les problèmes.",
+      "Organisation, attention aux détails, autonomie et esprit d’équipe.",
+      "Maîtrise des outils informatiques courants : Microsoft Office et messagerie.",
+      "Connaissance du logiciel MEWS fortement appréciée.",
+      "Disponibilité pour des horaires de journée variables, les week-ends et jours fériés."
+    ],
+    "salary": "4 500 à 5 000 DH selon les compétences et l’expérience",
+    "contactEmail": "contact@interactjob.ma",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-07",
+    "featured": false,
+    "sponsored": false,
+    "slug": "receptionniste-front-desk-agent-hf-marrakech",
+    "country": "Maroc",
+    "contract_type": "Non précisé",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-07",
+    "date_scraped": "2026-12-07T17:58:14.526Z",
+    "date_expires": "2027-01-06",
+    "expired": false,
+    "hr_commentary": "",
+    "meta_title": "Réceptionniste / Front Desk Agent (H/F) – Marrakech",
+    "meta_description": "Offre emploi : Réceptionniste / Front Desk Agent (H/F) chez Hôtel client d’InteractJob à Marrakech. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Réceptionniste / Front Desk Agent (H/F) chez Hôtel client d’InteractJob — Marrakech",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Réceptionniste / Front Desk Agent (H/F)",
+      "description": "Un hôtel client d’InteractJob, situé dans la médina de Marrakech, recherche un(e) Réceptionniste / Front Desk Agent pour accueillir une clientèle internationale et contribuer au bon déroulement du séjour. Le nom de l’établissement est confidentiel.\n\nMISSIONS\n\n- Accueillir les voyageurs et assurer les arrivées et les départs.\n- Renseigner les clients sur les activités, événements et lieux à découvrir à Marrakech.\n- Gérer les réservations, les demandes de renseignements et les demandes des clients.\n- Effectuer les encaissements avec rigueur et maintenir un espace de réception organisé.\n- Coordonner le suivi des demandes avec les équipes de ménage et de maintenance.\n- Traiter rapidement les réclamations et contribuer à la satisfaction des clients ainsi qu’à la réputation en ligne de l’établissement.\n- Préparer le buffet du petit-déjeuner.\n- Transmettre les déclarations de police.\n\nCONDITIONS\n\nPoste basé à Marrakech, dans la médina. Flexibilité pour travailler sur différents horaires de journée, y compris les week-ends et les jours fériés. Type de contrat non précisé. Rémunération annoncée : 4 500 à 5 000 DH selon les compétences et l’expérience ; périodicité à confirmer.\n\nUn environnement de travail convivial, collaboratif et international, avec des possibilités de développement personnel et professionnel.\n\nCANDIDATURE\n\nPostulez via le formulaire InteractJob ou envoyez votre CV à contact@interactjob.ma avec l’objet « Réceptionniste – Marrakech ». Les candidatures sont centralisées par InteractJob pour préserver la confidentialité de l’établissement.",
+      "datePosted": "2026-12-07",
+      "validThrough": "2027-01-06",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Marrakech",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Hôtel client d’InteractJob"
+      }
+    }
+  },
+  {
     "id": "b31a02fe-0bfe-4fb4-8a41-af55464b0021",
     "publicationRequestId": "247d9e07-7df2-42af-b723-c469e1a5a038",
     "title": "OFFRE DE STAGE – LABORATOIRE D’ANATOMIE PATHOLOGIQUE À AGADIR",
