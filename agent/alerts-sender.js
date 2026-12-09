@@ -18,6 +18,9 @@ import { fileURLToPath, pathToFileURL } from 'url';
 import crypto from 'crypto';
 import { sendEmail } from './mailer.js';
 import { log } from './logger.js';
+import { readFileSync } from 'node:fs';
+
+const { validDays: REMOTE_VALID_DAYS } = JSON.parse(readFileSync(new URL('../lib/remote-job-policy.json', import.meta.url), 'utf8'));
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, '..', 'data');
@@ -56,6 +59,8 @@ function matchesConcours(c, filters) {
 }
 
 function matchesRemote(job, filters) {
+  const published = Date.parse(job.published);
+  if (!Number.isFinite(published) || Date.now() - published >= REMOTE_VALID_DAYS * 86400000) return false;
   if (filters.keywords?.length) {
     const haystack = `${job.title} ${job.company} ${job.category || ''}`.toLowerCase();
     if (!filters.keywords.some(kw => haystack.includes(kw.toLowerCase()))) return false;

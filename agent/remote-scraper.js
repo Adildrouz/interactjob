@@ -1,7 +1,7 @@
 /**
  * InteractJob — Remote Jobs Scraper
  * Fetches 17 RSS feeds, filters last 48h, deduplicates by URL hash,
- * keeps 7 days of history, saves to data/remote-jobs.json, and git-pushes
+ * keeps the shared validity window, saves to data/remote-jobs.json, and git-pushes
  * so Vercel rebuilds only when new jobs are found.
  */
 
@@ -18,7 +18,8 @@ dotenvConfig({ path: path.join(__dirname, '.env'), override: false });
 
 const DATA_PATH  = path.join(__dirname, '../data/remote-jobs.json');
 const REPO_ROOT  = path.join(__dirname, '..');
-const KEEP_DAYS  = 7;
+const { validDays: KEEP_DAYS } = fs.readJsonSync(path.join(__dirname, '../lib/remote-job-policy.json'));
+if (!Number.isInteger(KEEP_DAYS) || KEEP_DAYS < 1) throw new Error('Invalid remote job retention policy');
 const HOURS_48   = 48 * 60 * 60 * 1000;
 
 const FEEDS = [
@@ -103,7 +104,7 @@ async function fetchFeed({ url, source, category }) {
     for (const item of feed.items || []) {
       const published = item.pubDate || item.isoDate || null;
       const pubMs     = published ? new Date(published).getTime() : 0;
-      if (pubMs < cutoff) continue;
+      if (!Number.isFinite(pubMs) || pubMs < cutoff || pubMs > Date.now()) continue;
 
       const link = item.link || item.guid || '';
       if (!link) continue;
@@ -134,7 +135,7 @@ async function fetchFeed({ url, source, category }) {
     return jobs;
   } catch (err) {
     console.error(`[remote-scraper] ERREUR ${source} (${url}): ${err.message}`);
-    return [];
+    throw err;
   }
 }
 
@@ -142,9 +143,10 @@ async function main() {
   console.log('[remote-scraper] Démarrage...');
   await fs.ensureDir(path.dirname(DATA_PATH));
 
-  // Load & prune old jobs (keep KEEP_DAYS days)
+  // Retain offers for the full declared validity window, including direct offers.
   let existing = [];
-  try { existing = await fs.readJson(DATA_PATH); } catch { /* first run */ }
+  try { existing = await fs.readJson(DATA_PATH); } catch (err) { if (err.code !== 'ENOENT') throw err; }
+  const originalJson = JSON.stringify(existing);
   const keepCutoff = Date.now() - KEEP_DAYS * 24 * 60 * 60 * 1000;
   existing = existing.filter(j => new Date(j.published).getTime() > keepCutoff);
 
@@ -154,15 +156,23 @@ async function main() {
   // Fetch feeds in batches of 4 to avoid memory spikes
   const BATCH = 4;
   const fetched = [];
+  let successfulFeeds = 0;
   for (let i = 0; i < FEEDS.length; i += BATCH) {
     const batch = FEEDS.slice(i, i + BATCH);
     const results = await Promise.allSettled(batch.map(f => fetchFeed(f)));
+    successfulFeeds += results.filter(r => r.status === 'fulfilled').length;
     fetched.push(...results.flatMap(r => r.status === 'fulfilled' ? r.value : []));
     if (typeof gc === 'function') gc();
   }
+  if (!successfulFeeds) throw new Error('All remote feeds failed; existing data preserved');
 
   // Deduplicate by link hash (not by ID, since IDs are now slugs)
-  const newJobs = fetched.filter(j => !existingLinks.has(makeId(j.link)));
+  const newJobs = fetched.filter(j => {
+    const key = makeId(j.link);
+    if (existingLinks.has(key)) return false;
+    existingLinks.add(key);
+    return new Date(j.published).getTime() > keepCutoff;
+  });
 
   const finalJobs = [...newJobs, ...existing].sort(
     (a, b) => new Date(b.published).getTime() - new Date(a.published).getTime()
@@ -170,10 +180,11 @@ async function main() {
 
   await fs.writeJson(DATA_PATH, finalJobs, { spaces: 2 });
   console.log(`[remote-scraper] ${newJobs.length} nouveaux jobs. Total: ${finalJobs.length} jobs.`);
+  if (process.argv.includes('--no-push')) return;
 
-  // Git push only when new jobs were found (avoids unnecessary Vercel deploys)
-  if (newJobs.length === 0) {
-    console.log('[remote-scraper] Aucun nouveau job — git push ignoré.');
+  // Publish removals too, otherwise expired offers survive in deployed data.
+  if (JSON.stringify(finalJobs) === originalJson) {
+    console.log('[remote-scraper] Aucun changement — git push ignoré.');
     return;
   }
 
