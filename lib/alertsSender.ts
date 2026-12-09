@@ -5,6 +5,7 @@ import path from "path";
 import { sendEmail } from "@/lib/mailer";
 import { describeFilters, ALERT_SUBSCRIBERS_COLLECTION, ALERT_EMAIL_LOGS_COLLECTION } from "@/lib/alerts";
 import type { AlertType, AlertFilters } from "@/types/alerts";
+import { isRemoteJobExpired } from '@/lib/remoteJobs';
 
 /**
  * TS port of agent/alerts-sender.js's matching + digest logic, for the admin
@@ -60,6 +61,7 @@ function matchesConcours(c: JsonRow, filters: AlertFilters): boolean {
 }
 
 function matchesRemote(job: JsonRow, filters: AlertFilters): boolean {
+  if (isRemoteJobExpired(job.published)) return false;
   if (filters.keywords?.length) {
     const haystack = `${job.title} ${job.company} ${job.category || ""}`.toLowerCase();
     if (!filters.keywords.some((kw) => haystack.includes(kw.toLowerCase()))) return false;

@@ -205,6 +205,14 @@ export default async function RemoteJobPage(
   const job = allJobs.find((j) => j.id === id);
   if (!job) notFound();
 
+  if (isRemoteJobExpired(job.published)) return (
+    <main className="max-w-3xl mx-auto px-4 py-16">
+      <h1 className="text-2xl font-bold mb-4">Cette offre de télétravail est expirée</h1>
+      <p className="mb-6">{job.title} — {job.company}. Cette annonce ne reçoit plus de candidatures sur InteractJob.</p>
+      <Link href={"/offres/remote" as any} className="text-primary underline">Consulter les offres de télétravail disponibles</Link>
+    </main>
+  );
+
   const srcLabel  = SOURCE_LABEL[job.source] ?? job.source;
   const catColor  = CATEGORY_COLOR[job.category] ?? "bg-gray-100 text-gray-600";
   const catDesc   = CATEGORY_DESCRIPTION[job.category] ?? "poste en télétravail";
@@ -214,7 +222,7 @@ export default async function RemoteJobPage(
 
   // Related jobs — same category, different id
   const related = allJobs
-    .filter((j) => j.category === job.category && j.id !== job.id)
+    .filter((j) => j.category === job.category && j.id !== job.id && !isRemoteJobExpired(j.published))
     .slice(0, 3);
 
   return (

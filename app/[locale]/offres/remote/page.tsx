@@ -2,6 +2,7 @@
 import { useState, useMemo, useCallback, Suspense } from "react";
 import { useSearchParams, usePathname } from "next/navigation";
 import Pagination from "@/components/Pagination";
+import { isRemoteJobExpired } from '@/lib/remoteJobs';
 
 type RemoteJob = {
   id: string;
@@ -46,7 +47,7 @@ function inferNiveau(job: RemoteJob): Niveau {
 // reconciliation — when the filtered list shrinks, React leaves stale
 // cards mounted. We attach a guaranteed-unique `_key` (id + index) and
 // use that for rendering instead.
-const enrichedJobs: EnrichedJob[] = rawJobs.map((j, idx) => ({
+const enrichedJobs: EnrichedJob[] = rawJobs.filter(j => !isRemoteJobExpired(j.published)).map((j, idx) => ({
   ...j,
   _workMode: inferWorkMode(j),
   _niveau:   inferNiveau(j),
