@@ -1,5 +1,65 @@
 [
   {
+    "id": "2c68e093-bec1-4a6b-b371-04c68970f346",
+    "publicationRequestId": "2fcae6f8-d157-4779-b859-5011e275ed6e",
+    "title": "Serveur(se)",
+    "company": "AMANDINE",
+    "companyInitials": "A",
+    "companyColor": "#059669",
+    "city": "Casablanca",
+    "sector": "Hôtellerie",
+    "contractType": "Non précisé",
+    "description": "Dans le cadre de l'ouverture prochaine de notre nouvel établissement regroupant un Café- Restaurant et une Boulangerie-Pâtisserie fine à Maârif Casablanca, nous recrutons des collaborateurs motivés, dynamiques et professionnels pour constituer notre future équipe.\n\nMODALITÉS DE CANDIDATURE:\n\nLes candidats intéressés sont invités à envoyer leur CV en précisant le poste souhaité.\n\nRejoignez une équipe dynamique et participez à une belle aventure professionnelle !\n\nMaârif - CASABLANCA",
+    "requirements": [
+      "- Serveur(se) avec une expérience professionnelle d'au moins 1 à 2 ans dans un poste similaire.",
+      "-Bonne maitrise du français à l'oral avec une aisance dans la communication et les échanges avec la clientèle.",
+      "-Bonne présentation et excellent relationnel, avec un sens de l’accueil et du service client.",
+      "-Dynamisme, ponctualité et esprit d'équipe.",
+      "-Sérieux, motivation et sens des responsabilités."
+    ],
+    "salary": null,
+    "contactEmail": "mohamed.laarouchi@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-10",
+    "featured": false,
+    "sponsored": false,
+    "slug": "serveurse-casablanca",
+    "country": "Maroc",
+    "contract_type": "Non précisé",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-10",
+    "date_scraped": "2026-12-10T20:47:42.877Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Serveur(se) – Casablanca",
+    "meta_description": "Offre emploi : Serveur(se) chez AMANDINE à Casablanca. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Serveur(se) chez AMANDINE — Casablanca",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Serveur(se)",
+      "description": "Dans le cadre de l'ouverture prochaine de notre nouvel établissement regroupant un Café- Restaurant et une Boulangerie-Pâtisserie fine à Maârif Casablanca, nous recrutons des collaborateurs motivés, dynamiques et professionnels pour constituer notre future équipe.\n\nMODALITÉS DE CANDIDATURE:\n\nLes candidats intéressés sont invités à envoyer leur CV en précisant le poste souhaité.\n\nRejoignez une équipe dynamique et participez à une belle aventure professionnelle !\n\nMaârif - CASABLANCA",
+      "datePosted": "2026-12-10",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Casablanca",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "AMANDINE"
+      }
+    }
+  },
+  {
     "id": "ba44d59d-21b2-49a2-8393-e2ab465cad8f",
     "title": "Réceptionniste / Front Desk Agent (H/F)",
     "company": "Hôtel client d’InteractJob",
