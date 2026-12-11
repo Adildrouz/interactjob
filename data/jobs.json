@@ -1,5 +1,65 @@
 [
   {
+    "id": "b8a79253-29f1-457c-aa37-0ba7972da565",
+    "publicationRequestId": "c89bb504-cd66-4382-ae49-1b9c19a60701",
+    "title": "VENDEUSE BOULANGERIE PATISSERIE",
+    "company": "AMANDINE",
+    "companyInitials": "A",
+    "companyColor": "#059669",
+    "city": "Casablanca",
+    "sector": "Commerce",
+    "contractType": "Non précisé",
+    "description": "Dans le cadre de l'ouverture prochaine de notre nouvel établissement regroupant un Café- Restaurant et une Boulangerie-Pâtisserie fine à Maârif Casablanca, nous recrutons des collaborateurs motivés, dynamiques et professionnels pour constituer notre future équipe.\n\nMODALITÉS DE CANDIDATURE:\n\nLes candidats intéressés sont invités à envoyer leur CV en précisant le poste souhaité.\n\nRejoignez une équipe dynamique et participez à une belle aventure professionnelle !\n\nMaârif - CASABLANCA",
+    "requirements": [
+      "-Vendeuse avec une expérience professionnelle d'au moins 1 à 2 ans dans un poste similaire.",
+      "-Bonne maitrise du français à l'oral avec une aisance dans la communication et les échanges avec la clientèle.",
+      "-Bonne présentation et excellent relationnel, avec un sens de l’accueil et du service client.",
+      "-Dynamisme, ponctualité et esprit d'équipe.",
+      "-Sérieux, motivation et sens des responsabilités."
+    ],
+    "salary": null,
+    "contactEmail": "mohamed.laarouchi@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-11",
+    "featured": false,
+    "sponsored": false,
+    "slug": "vendeuse-boulangerie-patisserie-casablanca",
+    "country": "Maroc",
+    "contract_type": "Non précisé",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-11",
+    "date_scraped": "2026-12-11T09:46:18.298Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "VENDEUSE BOULANGERIE PATISSERIE – Casablanca",
+    "meta_description": "Offre emploi : VENDEUSE BOULANGERIE PATISSERIE chez AMANDINE à Casablanca. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "VENDEUSE BOULANGERIE PATISSERIE chez AMANDINE — Casablanca",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "VENDEUSE BOULANGERIE PATISSERIE",
+      "description": "Dans le cadre de l'ouverture prochaine de notre nouvel établissement regroupant un Café- Restaurant et une Boulangerie-Pâtisserie fine à Maârif Casablanca, nous recrutons des collaborateurs motivés, dynamiques et professionnels pour constituer notre future équipe.\n\nMODALITÉS DE CANDIDATURE:\n\nLes candidats intéressés sont invités à envoyer leur CV en précisant le poste souhaité.\n\nRejoignez une équipe dynamique et participez à une belle aventure professionnelle !\n\nMaârif - CASABLANCA",
+      "datePosted": "2026-12-11",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Casablanca",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "AMANDINE"
+      }
+    }
+  },
+  {
     "id": "b9a4f5d9-0e9f-4068-897d-12be06397b09",
     "publicationRequestId": "c34ed518-1cc1-4b6b-891c-df64d17f39b8",
     "title": "Barista",
