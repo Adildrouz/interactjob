@@ -1,5 +1,61 @@
 [
   {
+    "id": "5758a18d-96a8-40c5-8513-fa6d2620fe37",
+    "publicationRequestId": "890c6db5-2612-41e4-be30-21eeb8d424d2",
+    "title": "Délégué(e) médical(e) en médecine esthétique – Tout le Maroc",
+    "company": "HANGUG PHARMA",
+    "companyInitials": "HP",
+    "companyColor": "#E11D48",
+    "city": "Rabat",
+    "sector": "Santé",
+    "contractType": "Non précisé",
+    "description": "HANGUG PHARMA recrute un(e) délégué(e) médical(e) en médecine esthétique. Entreprise basée à Rabat ; candidatures ouvertes dans toutes les régions du Maroc. Le secteur de prospection sera défini selon votre ville et votre mobilité. Type de contrat à discuter.\n\nVos missions : prospecter les cabinets et cliniques de votre secteur, présenter notre gamme de dispositifs médicaux aux professionnels de santé et assurer le suivi des contacts sur le terrain.\n\nPour postuler, envoyez votre CV à pharmahangug@gmail.com en précisant votre ville et les régions que vous pouvez couvrir. Objet : Candidature Délégué(e) médical(e) – [Votre ville].",
+    "requirements": [
+      "Autonomie, organisation et aisance relationnelle. Une expérience en délégation médicale ou dans la distribution de dispositifs médicaux est un atout."
+    ],
+    "salary": null,
+    "contactEmail": "pharmahangug@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-15",
+    "featured": false,
+    "sponsored": false,
+    "slug": "deleguee-medicale-en-medecine-esthetique-tout-le-maroc-rabat",
+    "country": "Maroc",
+    "contract_type": "Non précisé",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-15",
+    "date_scraped": "2026-12-15T00:29:48.201Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Délégué(e) médical(e) en médecine esthétique – Tout le Maroc",
+    "meta_description": "Offre emploi : Délégué(e) médical(e) en médecine esthétique – Tout le Maroc chez HANGUG PHARMA à Rabat. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Délégué(e) médical(e) en médecine esthétique – Tout le Maroc chez HANGUG PHARMA — Rabat",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Délégué(e) médical(e) en médecine esthétique – Tout le Maroc",
+      "description": "HANGUG PHARMA recrute un(e) délégué(e) médical(e) en médecine esthétique. Entreprise basée à Rabat ; candidatures ouvertes dans toutes les régions du Maroc. Le secteur de prospection sera défini selon votre ville et votre mobilité. Type de contrat à discuter.\n\nVos missions : prospecter les cabinets et cliniques de votre secteur, présenter notre gamme de dispositifs médicaux aux professionnels de santé et assurer le suivi des contacts sur le terrain.\n\nPour postuler, envoyez votre CV à pharmahangug@gmail.com en précisant votre ville et les régions que vous pouvez couvrir. Objet : Candidature Délégué(e) médical(e) – [Votre ville].",
+      "datePosted": "2026-12-15",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Rabat",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "HANGUG PHARMA"
+      }
+    }
+  },
+  {
     "id": "c5a9838c-3898-492e-b02f-48296b182bef",
     "publicationRequestId": "73c42bac-7213-495c-a5b0-16d4baee8efa",
     "title": "Stagiaire commercial(e) (H/F) – français et anglais",
