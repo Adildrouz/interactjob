@@ -1,5 +1,65 @@
 [
   {
+    "id": "101c8516-dbb6-4fa1-bdd1-6ded9d3b0c1c",
+    "title": "Technicien frigoriste (H/F)",
+    "company": "Hôtel Le Golf d’Essaouira & Spa",
+    "companyInitials": "HL",
+    "companyColor": "#E11D48",
+    "city": "Essaouira",
+    "sector": "Hôtellerie, Restauration & Tourisme",
+    "sectorOther": "",
+    "contractType": "Intérim",
+    "description": "L’Hôtel Le Golf d’Essaouira & Spa recherche un(e) technicien(ne) frigoriste pour une mission d’intérim de 6 mois au sein de son équipe technique, à Essaouira. En collaboration avec le responsable technique, vous contribuez au bon fonctionnement des installations frigorifiques de l’établissement.\n\nMISSIONS\n- Contrôler quotidiennement le fonctionnement et les températures des installations frigorifiques.\n- Assurer la maintenance préventive et corrective des équipements.\n- Diagnostiquer les pannes et réaliser les interventions nécessaires relevant de vos compétences.\n- Effectuer l’entretien courant et signaler les anomalies.\n- Renseigner les interventions et les besoins en pièces et rendre compte au responsable technique.\n- Respecter les procédures de sécurité et d’hygiène.\n\nCONTRAT\nMission d’intérim de 6 mois. Poste basé à Essaouira.\n\nCANDIDATURE\nPostulez avec votre CV via le formulaire InteractJob, ou par e-mail à careers@golfdessaouira.com avec l’objet « Technicien frigoriste — Essaouira ». Merci de préciser votre disponibilité.",
+    "requirements": [
+      "Compétences en froid et maintenance frigorifique.",
+      "Capacité de diagnostic et de résolution des pannes.",
+      "Rigueur, réactivité et esprit d’équipe.",
+      "Respect des consignes de sécurité et d’hygiène.",
+      "Une expérience en milieu hôtelier est appréciée."
+    ],
+    "salary": "Non communiqué",
+    "contactEmail": "careers@golfdessaouira.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-15",
+    "featured": false,
+    "sponsored": false,
+    "slug": "technicien-frigoriste-hf-essaouira",
+    "country": "Maroc",
+    "contract_type": "Intérim",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-15",
+    "date_scraped": "2026-12-15T17:06:00.363Z",
+    "date_expires": "2027-01-14",
+    "expired": false,
+    "hr_commentary": "",
+    "meta_title": "Technicien frigoriste (H/F) – Essaouira",
+    "meta_description": "Offre emploi : Technicien frigoriste (H/F) chez Hôtel Le Golf d’Essaouira & Spa à Essaouira. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Technicien frigoriste (H/F) chez Hôtel Le Golf d’Essaouira & Spa — Essaouira",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Technicien frigoriste (H/F)",
+      "description": "L’Hôtel Le Golf d’Essaouira & Spa recherche un(e) technicien(ne) frigoriste pour une mission d’intérim de 6 mois au sein de son équipe technique, à Essaouira. En collaboration avec le responsable technique, vous contribuez au bon fonctionnement des installations frigorifiques de l’établissement.\n\nMISSIONS\n- Contrôler quotidiennement le fonctionnement et les températures des installations frigorifiques.\n- Assurer la maintenance préventive et corrective des équipements.\n- Diagnostiquer les pannes et réaliser les interventions nécessaires relevant de vos compétences.\n- Effectuer l’entretien courant et signaler les anomalies.\n- Renseigner les interventions et les besoins en pièces et rendre compte au responsable technique.\n- Respecter les procédures de sécurité et d’hygiène.\n\nCONTRAT\nMission d’intérim de 6 mois. Poste basé à Essaouira.\n\nCANDIDATURE\nPostulez avec votre CV via le formulaire InteractJob, ou par e-mail à careers@golfdessaouira.com avec l’objet « Technicien frigoriste — Essaouira ». Merci de préciser votre disponibilité.",
+      "datePosted": "2026-12-15",
+      "validThrough": "2027-01-14",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Essaouira",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Hôtel Le Golf d’Essaouira & Spa"
+      }
+    }
+  },
+  {
     "id": "9eefd15f-953d-4c34-bf5a-feed25a60460",
     "title": "Chef de cuisine (H/F) — Candidatures anticipées",
     "company": "Établissement hôtelier confidentiel — InteractJob",
