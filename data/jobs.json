@@ -1,5 +1,66 @@
 [
   {
+    "id": "d8aec698-35e6-460f-bd2f-274d8cd3c93a",
+    "title": "Réceptionniste (H/F) — Candidatures anticipées",
+    "company": "Établissement hôtelier confidentiel — InteractJob",
+    "companyInitials": "ÉH",
+    "companyColor": "#065F46",
+    "city": "Essaouira",
+    "sector": "Hôtellerie, Restauration & Tourisme",
+    "sectorOther": "",
+    "contractType": "CDI",
+    "description": "Candidatures anticipées : InteractJob constitue un vivier pour un établissement hôtelier confidentiel à Essaouira. Le lancement du recrutement et la prise de poste restent soumis à validation finale. Cette collecte ne constitue pas une promesse d’embauche.\n\nLE POSTE\nUn établissement de charme à Essaouira prépare un recrutement de réceptionniste. CDI prévu ; date de prise de poste à confirmer après validation. Aucun salaire communiqué.\n\nMISSIONS\n- Accueillir les clients et les accompagner lors de leur arrivée.\n- Répondre aux demandes, renseignements et réservations.\n- Assurer les check-in et check-out.\n- Suivre les réservations par e-mail, téléphone et plateformes en ligne.\n- Coordonner les demandes avec la restauration et les services d’entretien.\n- Participer au planning, à la facturation et au suivi des dossiers clients.\n- Maintenir un accueil propre et organisé, dans le respect des standards de qualité et de discrétion.\n\nCADRE PRÉVU\nRepas sur place, apprentissage du métier et formation terrain au sein d’une équipe à taille humaine. Conditions définitives à confirmer lors de la validation du recrutement.\n\nCANDIDATURE\nPostulez sur InteractJob ou envoyez votre CV à contact@interactjob.ma, objet : « Réceptionniste — Essaouira — IJ-ESS-REC-1215 ». Précisez votre disponibilité. Les candidatures sont centralisées par InteractJob ; le nom de l’établissement reste confidentiel.",
+    "requirements": [
+      "Diplôme en gestion hôtelière ; profils récemment diplômés bienvenus.",
+      "Bon niveau en français et en anglais.",
+      "Sens de l’accueil, de l’écoute et présentation professionnelle.",
+      "Aisance avec les e-mails et Excel.",
+      "Organisation, sérieux, curiosité et motivation pour apprendre.",
+      "Discrétion, professionnalisme et sens du détail."
+    ],
+    "salary": "Non communiqué",
+    "contactEmail": "contact@interactjob.ma",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-15",
+    "featured": false,
+    "sponsored": false,
+    "slug": "receptionniste-hf-candidatures-anticipees-essaouira",
+    "country": "Maroc",
+    "contract_type": "CDI",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-15",
+    "date_scraped": "2026-12-15T16:45:26.239Z",
+    "date_expires": "2027-01-14",
+    "expired": false,
+    "hr_commentary": "",
+    "meta_title": "Réceptionniste (H/F) — Candidatures anticipées – Essaouira",
+    "meta_description": "Offre emploi : Réceptionniste (H/F) — Candidatures anticipées chez Établissement hôtelier confidentiel — InteractJob à Essaouira. Candidatez maintenant sur",
+    "linkedin_caption": "Réceptionniste (H/F) — Candidatures anticipées chez Établissement hôtelier confidentiel — InteractJob — Essaouira",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Réceptionniste (H/F) — Candidatures anticipées",
+      "description": "Candidatures anticipées : InteractJob constitue un vivier pour un établissement hôtelier confidentiel à Essaouira. Le lancement du recrutement et la prise de poste restent soumis à validation finale. Cette collecte ne constitue pas une promesse d’embauche.\n\nLE POSTE\nUn établissement de charme à Essaouira prépare un recrutement de réceptionniste. CDI prévu ; date de prise de poste à confirmer après validation. Aucun salaire communiqué.\n\nMISSIONS\n- Accueillir les clients et les accompagner lors de leur arrivée.\n- Répondre aux demandes, renseignements et réservations.\n- Assurer les check-in et check-out.\n- Suivre les réservations par e-mail, téléphone et plateformes en ligne.\n- Coordonner les demandes avec la restauration et les services d’entretien.\n- Participer au planning, à la facturation et au suivi des dossiers clients.\n- Maintenir un accueil propre et organisé, dans le respect des standards de qualité et de discrétion.\n\nCADRE PRÉVU\nRepas sur place, apprentissage du métier et formation terrain au sein d’une équipe à taille humaine. Conditions définitives à confirmer lors de la validation du recrutement.\n\nCANDIDATURE\nPostulez sur InteractJob ou envoyez votre CV à contact@interactjob.ma, objet : « Réceptionniste — Essaouira — IJ-ESS-REC-1215 ». Précisez votre disponibilité. Les candidatures sont centralisées par InteractJob ; le nom de l’établissement reste confidentiel.",
+      "datePosted": "2026-12-15",
+      "validThrough": "2027-01-14",
+      "employmentType": "FULL_TIME",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Essaouira",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Établissement hôtelier confidentiel — InteractJob"
+      }
+    }
+  },
+  {
     "id": "efc02637-eaba-46e6-a0f8-703aac73a908",
     "publicationRequestId": "0d2797b1-6854-420b-8508-4dbe48a9b691",
     "title": "Chef sushi expérimenté (H/F)",
