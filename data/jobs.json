@@ -1,5 +1,63 @@
 [
   {
+    "id": "c5a9838c-3898-492e-b02f-48296b182bef",
+    "publicationRequestId": "73c42bac-7213-495c-a5b0-16d4baee8efa",
+    "title": "Stagiaire commercial(e) (H/F) – français et anglais",
+    "company": "BRIOSS TECHNOLOGIES",
+    "companyInitials": "BT",
+    "companyColor": "#065F46",
+    "city": "Casablanca",
+    "sector": "Commerce",
+    "contractType": "Stage",
+    "description": "Brioss Technologies, intégrateur IT à Casablanca depuis 2010 (réseaux, WiFi, cybersécurité, vidéosurveillance, alarmes, domotique), recherche un(e) stagiaire pour son service commercial. Démarrage immédiat.\n\nVos missions :\n– répondre aux demandes des clients par e-mail et WhatsApp\n– préparer les devis avec l'appui de l'équipe\n– relancer les devis envoyés et tenir le CRM à jour\n– participer à la prospection de nouvelles entreprises\n\nVous serez formé(e) à nos produits et à notre méthode de vente dès la première semaine.\n\nPour postuler : envoyez votre CV à brioss@brioss.ma ou par WhatsApp au 06 63 60 26 08.",
+    "requirements": [
+      "Bac+2/+3 en commerce, gestion ou technico-commercial (en cours ou obtenu)",
+      "Bon niveau de français et d'anglais, à l'écrit comme à l'oral",
+      "À l'aise avec l'outil informatique, intérêt pour la technologie"
+    ],
+    "salary": null,
+    "contactEmail": "brioss@brioss.ma",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-15",
+    "featured": false,
+    "sponsored": false,
+    "slug": "stagiaire-commerciale-hf-francais-et-anglais-casablanca",
+    "country": "Maroc",
+    "contract_type": "Stage",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-15",
+    "date_scraped": "2026-12-15T00:29:33.924Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Stagiaire commercial(e) (H/F) – français et anglais – Casabl",
+    "meta_description": "Offre emploi : Stagiaire commercial(e) (H/F) – français et anglais chez BRIOSS TECHNOLOGIES à Casablanca. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Stagiaire commercial(e) (H/F) – français et anglais chez BRIOSS TECHNOLOGIES — Casablanca",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Stagiaire commercial(e) (H/F) – français et anglais",
+      "description": "Brioss Technologies, intégrateur IT à Casablanca depuis 2010 (réseaux, WiFi, cybersécurité, vidéosurveillance, alarmes, domotique), recherche un(e) stagiaire pour son service commercial. Démarrage immédiat.\n\nVos missions :\n– répondre aux demandes des clients par e-mail et WhatsApp\n– préparer les devis avec l'appui de l'équipe\n– relancer les devis envoyés et tenir le CRM à jour\n– participer à la prospection de nouvelles entreprises\n\nVous serez formé(e) à nos produits et à notre méthode de vente dès la première semaine.\n\nPour postuler : envoyez votre CV à brioss@brioss.ma ou par WhatsApp au 06 63 60 26 08.",
+      "datePosted": "2026-12-15",
+      "employmentType": "INTERN",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Casablanca",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "BRIOSS TECHNOLOGIES"
+      }
+    }
+  },
+  {
     "id": "b8a79253-29f1-457c-aa37-0ba7972da565",
     "publicationRequestId": "c89bb504-cd66-4382-ae49-1b9c19a60701",
     "title": "VENDEUSE BOULANGERIE PATISSERIE",
