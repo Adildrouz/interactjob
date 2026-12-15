@@ -1,5 +1,61 @@
 [
   {
+    "id": "efc02637-eaba-46e6-a0f8-703aac73a908",
+    "publicationRequestId": "0d2797b1-6854-420b-8508-4dbe48a9b691",
+    "title": "Chef sushi expérimenté (H/F)",
+    "company": "Restaurant Le Baroque",
+    "companyInitials": "RL",
+    "companyColor": "#1D4ED8",
+    "city": "Tanger",
+    "sector": "Hôtellerie",
+    "contractType": "Non précisé",
+    "description": "Restaurant Le Baroque à Tanger recherche un chef sushi expérimenté, avec une préférence pour un chef de nationalité chinoise.\n\nMissions : préparation de sushis, makis, sashimis et spécialités asiatiques ; présentation des plats ; participation à la création de la carte ; gestion du poste et des produits ; respect des règles d’hygiène et de conservation.\n\nSalaire à discuter selon expérience. Envoyez votre CV et des photos de vos réalisations par WhatsApp au +212 6 39 30 06 12.",
+    "requirements": [
+      "Expérience confirmée en sushi, maîtrise de la cuisine asiatique, autonomie, sérieux, créativité et esprit d’équipe."
+    ],
+    "salary": null,
+    "contactEmail": "Tangerapphotel@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-15",
+    "featured": false,
+    "sponsored": false,
+    "slug": "chef-sushi-experimente-hf-tanger",
+    "country": "Maroc",
+    "contract_type": "Non précisé",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-15",
+    "date_scraped": "2026-12-15T00:30:21.310Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Chef sushi expérimenté (H/F) – Tanger",
+    "meta_description": "Offre emploi : Chef sushi expérimenté (H/F) chez Restaurant Le Baroque à Tanger. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Chef sushi expérimenté (H/F) chez Restaurant Le Baroque — Tanger",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Chef sushi expérimenté (H/F)",
+      "description": "Restaurant Le Baroque à Tanger recherche un chef sushi expérimenté, avec une préférence pour un chef de nationalité chinoise.\n\nMissions : préparation de sushis, makis, sashimis et spécialités asiatiques ; présentation des plats ; participation à la création de la carte ; gestion du poste et des produits ; respect des règles d’hygiène et de conservation.\n\nSalaire à discuter selon expérience. Envoyez votre CV et des photos de vos réalisations par WhatsApp au +212 6 39 30 06 12.",
+      "datePosted": "2026-12-15",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Tanger",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Restaurant Le Baroque"
+      }
+    }
+  },
+  {
     "id": "5758a18d-96a8-40c5-8513-fa6d2620fe37",
     "publicationRequestId": "890c6db5-2612-41e4-be30-21eeb8d424d2",
     "title": "Délégué(e) médical(e) en médecine esthétique – Tout le Maroc",
