@@ -1,5 +1,59 @@
 [
   {
+    "id": "75c9f865-d0a3-4e0d-8dae-ca7742f30857",
+    "publicationRequestId": "bf206ecd-63cb-4401-814b-f5f89f2b5f8a",
+    "title": "Téléprospecteur _ Homme",
+    "company": "Internal Solutions",
+    "companyInitials": "IS",
+    "companyColor": "#1D4ED8",
+    "city": "Marrakech",
+    "sector": "Marketing",
+    "contractType": "CDI",
+    "description": "Recrutement – Téléprospecteur Homme\n\nNous recherchons un téléprospecteur maîtrisant parfaitement le français, ayant une formation supérieure au Bac (Bac+2 ou plus). Une bonne connaissance du secteur de la rénovation énergétique serait un véritable atout.\n\nRémunération : À partir de 5 000 DH fixe + commissions.\n\nNous recherchons un profil dynamique, à l'aise à l'oral, doté d'un bon sens de la communication et d'une réelle motivation.",
+    "requirements": [],
+    "salary": "5 000",
+    "contactEmail": "aichaaicha72@outlook.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-16",
+    "featured": false,
+    "sponsored": false,
+    "slug": "teleprospecteur-_-homme-marrakech",
+    "country": "Maroc",
+    "contract_type": "CDI",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-16",
+    "date_scraped": "2026-12-16T10:04:55.090Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Téléprospecteur _ Homme – Marrakech",
+    "meta_description": "Offre emploi : Téléprospecteur _ Homme chez Internal Solutions à Marrakech. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Téléprospecteur _ Homme chez Internal Solutions — Marrakech",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Téléprospecteur _ Homme",
+      "description": "Recrutement – Téléprospecteur Homme\n\nNous recherchons un téléprospecteur maîtrisant parfaitement le français, ayant une formation supérieure au Bac (Bac+2 ou plus). Une bonne connaissance du secteur de la rénovation énergétique serait un véritable atout.\n\nRémunération : À partir de 5 000 DH fixe + commissions.\n\nNous recherchons un profil dynamique, à l'aise à l'oral, doté d'un bon sens de la communication et d'une réelle motivation.",
+      "datePosted": "2026-12-16",
+      "employmentType": "FULL_TIME",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Marrakech",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Internal Solutions"
+      }
+    }
+  },
+  {
     "id": "101c8516-dbb6-4fa1-bdd1-6ded9d3b0c1c",
     "title": "Technicien frigoriste (H/F)",
     "company": "Hôtel Le Golf d’Essaouira & Spa",
