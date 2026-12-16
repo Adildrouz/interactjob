@@ -1,5 +1,59 @@
 [
   {
+    "id": "40fe706b-59f0-43eb-9b78-7bff3bd21216",
+    "publicationRequestId": "48f12270-6f65-4935-92a1-3449a1f69720",
+    "title": "Assistante RH",
+    "company": "bouskoura food invest",
+    "companyInitials": "BF",
+    "companyColor": "#D97706",
+    "city": "Casablanca",
+    "sector": "Hôtellerie",
+    "contractType": "CDI",
+    "description": "Dans le cadre du renforcement de notre équipe, Bouskoura Food Invest, société opérant dans le secteur de la restauration, recrute une Assistante RH dynamique, organisée et motivée.\n\nMissions principales :\n\nAssurer le suivi administratif du personnel.\n\nParticiper au processus de recrutement et à la gestion des candidatures.\n\nPréparer les dossiers administratifs des salariés.\n\nAssurer le suivi des contrats de travail et des documents RH.\n\nParticiper à la gestion des absences, congés et retards.\n\nAssurer le classement et l'archivage des documents du personnel.\n\nContribuer à la préparation des éléments variables de paie.\n\nAssurer le suivi des déclarations et formalités administratives liées au personnel.\n\nProfil recherché :\n\nFormation en Ressources Humaines, gestion ou équivalent.\n\nUne première expérience dans un poste similaire est souhaitable.\n\nBonne maîtrise des outils informatiques (Word, Excel).\n\nSens de l'organisation, rigueur et discrétion.\n\nBon relationnel et esprit d'équipe.\n\nCapacité à gérer plusieurs tâches simultanément.\n\nNous proposons :\n\nUn salaire mensuel de 5 000 DH.\n\nUn environnement de travail professionnel.\n\nUne opportunité de développer vos compétences en ressources humaines.\n\nCandidature :\n\nLes personnes intéressées sont invitées à eASSISTANTE RHnvoyer leur CV en précisant l'intitulé « Assistante RH » en objet de leur candidature.",
+    "requirements": [],
+    "salary": "5000",
+    "contactEmail": "paie.foodinvest@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-16",
+    "featured": false,
+    "sponsored": false,
+    "slug": "assistante-rh-casablanca",
+    "country": "Maroc",
+    "contract_type": "CDI",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-16",
+    "date_scraped": "2026-12-16T19:42:45.923Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Assistante RH – Casablanca",
+    "meta_description": "Offre emploi : Assistante RH chez bouskoura food invest à Casablanca. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Assistante RH chez bouskoura food invest — Casablanca",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Assistante RH",
+      "description": "Dans le cadre du renforcement de notre équipe, Bouskoura Food Invest, société opérant dans le secteur de la restauration, recrute une Assistante RH dynamique, organisée et motivée.\n\nMissions principales :\n\nAssurer le suivi administratif du personnel.\n\nParticiper au processus de recrutement et à la gestion des candidatures.\n\nPréparer les dossiers administratifs des salariés.\n\nAssurer le suivi des contrats de travail et des documents RH.\n\nParticiper à la gestion des absences, congés et retards.\n\nAssurer le classement et l'archivage des documents du personnel.\n\nContribuer à la préparation des éléments variables de paie.\n\nAssurer le suivi des déclarations et formalités administratives liées au personnel.\n\nProfil recherché :\n\nFormation en Ressources Humaines, gestion ou équivalent.\n\nUne première expérience dans un poste similaire est souhaitable.\n\nBonne maîtrise des outils informatiques (Word, Excel).\n\nSens de l'organisation, rigueur et discrétion.\n\nBon relationnel et esprit d'équipe.\n\nCapacité à gérer plusieurs tâches simultanément.\n\nNous proposons :\n\nUn salaire mensuel de 5 000 DH.\n\nUn environnement de travail professionnel.\n\nUne opportunité de développer vos compétences en ressources humaines.\n\nCandidature :\n\nLes personnes intéressées sont invitées à eASSISTANTE RHnvoyer leur CV en précisant l'intitulé « Assistante RH » en objet de leur candidature.",
+      "datePosted": "2026-12-16",
+      "employmentType": "FULL_TIME",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Casablanca",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "bouskoura food invest"
+      }
+    }
+  },
+  {
     "id": "96d6ae0d-1682-4963-8d31-8904d7990785",
     "publicationRequestId": "a2628a67-0410-44de-ac8d-bb32fd37aee6",
     "title": "Représentant commercial (H/F) – Matériel médical, paramédical et orthopédique",
