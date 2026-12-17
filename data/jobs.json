@@ -1,5 +1,61 @@
 [
   {
+    "id": "1bddbc9e-e789-403a-a72e-537ede7eb5ad",
+    "publicationRequestId": "36909e74-707a-4109-8d12-c83f41232e23",
+    "title": "Prestataires indépendants – Services à domicile à Marrakech",
+    "company": "DIYA Pro",
+    "companyInitials": "DP",
+    "companyColor": "#7C2D12",
+    "city": "Marrakech",
+    "sector": "Artisanat",
+    "contractType": "Freelance",
+    "description": "Nass Marrakch, 3andkom chi 7erfa? DIYA Pro kat9elleb 3la prestataires indépendants f Marrakch : plomberie, électricité, maquillage, esthétique, cuisine, ménage, bricolage, jardinage w soutien scolaire à domicile.\n\nTsajjel fabor f application DIYA Pro, khtar les missions 3la 7sab lwe9t dyalk, paiement en cash men 3and client, 0% commission. Hadi collaboration indépendante, machi contrat salarié ni salaire fixe. Les missions 3la 7sab demandes dyal clients.\n\nAji tla9a m3a l’équipe DIYA : sebt 30 janvier 2027, men 10h tal 18h, Boston Café, Boulevard Allal El Fassi, Marrakch. Atay w viennoiseries fabor ! N3awnouk t7ell profil dyalk. Formulaire f site, machi obligatoire.\n\nMa tgoulich ma kaynach lkhedma ! Tsajjel f Di-ya Pro !\nhttps://diya-services.com/prestataires.html#rencontre",
+    "requirements": [
+      "Tkoun kat3ref 7erftek, sérieux(se), disponible f Marrakch. Profil w justificatifs selon prestation, validation 9bel réception dyal demandes."
+    ],
+    "salary": null,
+    "contactEmail": "diya.services232@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-17",
+    "featured": false,
+    "sponsored": false,
+    "slug": "prestataires-independants-services-a-domicile-a-marrakech-marrakech",
+    "country": "Maroc",
+    "contract_type": "Freelance",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-17",
+    "date_scraped": "2026-12-17T10:45:31.210Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Prestataires indépendants – Services à domicile à Marrakech ",
+    "meta_description": "Offre emploi : Prestataires indépendants – Services à domicile à Marrakech chez DIYA Pro à Marrakech. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Prestataires indépendants – Services à domicile à Marrakech chez DIYA Pro — Marrakech",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Prestataires indépendants – Services à domicile à Marrakech",
+      "description": "Nass Marrakch, 3andkom chi 7erfa? DIYA Pro kat9elleb 3la prestataires indépendants f Marrakch : plomberie, électricité, maquillage, esthétique, cuisine, ménage, bricolage, jardinage w soutien scolaire à domicile.\n\nTsajjel fabor f application DIYA Pro, khtar les missions 3la 7sab lwe9t dyalk, paiement en cash men 3and client, 0% commission. Hadi collaboration indépendante, machi contrat salarié ni salaire fixe. Les missions 3la 7sab demandes dyal clients.\n\nAji tla9a m3a l’équipe DIYA : sebt 30 janvier 2027, men 10h tal 18h, Boston Café, Boulevard Allal El Fassi, Marrakch. Atay w viennoiseries fabor ! N3awnouk t7ell profil dyalk. Formulaire f site, machi obligatoire.\n\nMa tgoulich ma kaynach lkhedma ! Tsajjel f Di-ya Pro !\nhttps://diya-services.com/prestataires.html#rencontre",
+      "datePosted": "2026-12-17",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Marrakech",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "DIYA Pro"
+      }
+    }
+  },
+  {
     "id": "40fe706b-59f0-43eb-9b78-7bff3bd21216",
     "publicationRequestId": "48f12270-6f65-4935-92a1-3449a1f69720",
     "title": "Assistante RH",
