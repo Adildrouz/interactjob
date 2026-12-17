@@ -1,5 +1,61 @@
 [
   {
+    "id": "04e70c66-9745-4912-ba01-b03a8aa1f6dc",
+    "publicationRequestId": "08fd86f2-ea01-49d2-8cd2-dbb5a916f2b0",
+    "title": "assistante administrative",
+    "company": "hydraumet",
+    "companyInitials": "H",
+    "companyColor": "#059669",
+    "city": "Casablanca",
+    "sector": "Autre",
+    "contractType": "Non précisé",
+    "description": "OFFRE D’EMPLOI – ASSISTANTE ADMINISTRATIVE & D’ACCUEIL\nUn Bureau d’Études situé à Casablanca recrute une Assistante Administrative et d’Accueil pour renforcer son équipe.\nLieu de travail :\nActuellement : Bd Al Qods, Aïn Chock – Casablanca.\nProchainement : Riad Sofia.\nProfil recherché :\nBac, Bac+1 ou Bac+2.\nSérieuse, dynamique, organisée et ponctuelle.\nBonne communication et bon relationnel.\nMaîtrise de Word, Excel et des outils informatiques.\nRésidant de préférence à proximité.\nMissions et responsabilités :\nAccueil physique des clients, partenaires et visiteurs.\nGestion des appels téléphoniques et des e-mails.\nClassement, archivage et organisation des documents.\nGestion et suivi des dossiers administratifs.\nPréparation et organisation des dossiers d’appels d’offres.\nSuivi des courriers et des rendez-vous.\nAssistance administrative générale au sein du bureau d’études.\nSalaire : 3 000 DH / mois\nLes candidates intéressées sont priées d’envoyer leur CV par mail hydraumet.n@gmail.com.",
+    "requirements": [
+      "bac, bac+1 ou bac+2"
+    ],
+    "salary": "3000",
+    "contactEmail": "hydraumet.n@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-17",
+    "featured": false,
+    "sponsored": false,
+    "slug": "assistante-administrative-casablanca",
+    "country": "Maroc",
+    "contract_type": "Non précisé",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-17",
+    "date_scraped": "2026-12-17T10:45:50.115Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "assistante administrative – Casablanca",
+    "meta_description": "Offre emploi : assistante administrative chez hydraumet à Casablanca. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "assistante administrative chez hydraumet — Casablanca",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "assistante administrative",
+      "description": "OFFRE D’EMPLOI – ASSISTANTE ADMINISTRATIVE & D’ACCUEIL\nUn Bureau d’Études situé à Casablanca recrute une Assistante Administrative et d’Accueil pour renforcer son équipe.\nLieu de travail :\nActuellement : Bd Al Qods, Aïn Chock – Casablanca.\nProchainement : Riad Sofia.\nProfil recherché :\nBac, Bac+1 ou Bac+2.\nSérieuse, dynamique, organisée et ponctuelle.\nBonne communication et bon relationnel.\nMaîtrise de Word, Excel et des outils informatiques.\nRésidant de préférence à proximité.\nMissions et responsabilités :\nAccueil physique des clients, partenaires et visiteurs.\nGestion des appels téléphoniques et des e-mails.\nClassement, archivage et organisation des documents.\nGestion et suivi des dossiers administratifs.\nPréparation et organisation des dossiers d’appels d’offres.\nSuivi des courriers et des rendez-vous.\nAssistance administrative générale au sein du bureau d’études.\nSalaire : 3 000 DH / mois\nLes candidates intéressées sont priées d’envoyer leur CV par mail hydraumet.n@gmail.com.",
+      "datePosted": "2026-12-17",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Casablanca",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "hydraumet"
+      }
+    }
+  },
+  {
     "id": "1bddbc9e-e789-403a-a72e-537ede7eb5ad",
     "publicationRequestId": "36909e74-707a-4109-8d12-c83f41232e23",
     "title": "Prestataires indépendants – Services à domicile à Marrakech",
