@@ -1,5 +1,61 @@
 [
   {
+    "id": "00e54395-7dab-48c6-a5be-480e41732e7b",
+    "publicationRequestId": "5c8f4bd8-ea21-4fd2-86b0-5cafe7234f64",
+    "title": "Khedma f Marrakch – Prestataires indépendants DIYA Pro",
+    "company": "DIYA Services",
+    "companyInitials": "DS",
+    "companyColor": "#059669",
+    "city": "Marrakech",
+    "sector": "Artisanat",
+    "contractType": "Freelance",
+    "description": "Ma tgoulich ma kaynach lkhedma ! Tsajjel f Di-ya Pro !\n\nDIYA Pro kat9elleb 3la prestataires indépendants f Marrakch: plomberie, électricité, ménage, cuisine à domicile, coiffure, maquillage, esthétique, montage de meubles, jardinage, lavage auto, mécanique auto, soutien scolaire.\n\nT9der tzid f dakhl dyalek, tkhayar les missions 3la 7sab disponibilité dyalek. Tsjil gratuit, 0% commission. Ma chi contrat salarié, nta/nti indépendant(e) w les missions 3la 7sab talab.\n\nKayna application DIYA Pro f App Store w Google Play. T9der tsajjel directement f application. Ila bghiti tla9a m3a l’équipe dyalna f Marrakch, nhar 30 janvier 2027 f Boston Café, mn 10h l 18h. Formulaire facultatif: https://diya-services.com/prestataires.html#rencontre\n\nMarhba bikom !",
+    "requirements": [
+      "Khassek tkoun kat9en 7erftek, katkhddem f Marrakch, w t9der t9eddem les justificatifs li kaytlbo f profil."
+    ],
+    "salary": null,
+    "contactEmail": "diya.services232@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-18",
+    "featured": false,
+    "sponsored": false,
+    "slug": "khedma-f-marrakch-prestataires-independants-diya-pro-marrakech",
+    "country": "Maroc",
+    "contract_type": "Freelance",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-18",
+    "date_scraped": "2026-12-18T12:52:51.851Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Khedma f Marrakch – Prestataires indépendants DIYA Pro – Mar",
+    "meta_description": "Offre emploi : Khedma f Marrakch – Prestataires indépendants DIYA Pro chez DIYA Services à Marrakech. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Khedma f Marrakch – Prestataires indépendants DIYA Pro chez DIYA Services — Marrakech",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Khedma f Marrakch – Prestataires indépendants DIYA Pro",
+      "description": "Ma tgoulich ma kaynach lkhedma ! Tsajjel f Di-ya Pro !\n\nDIYA Pro kat9elleb 3la prestataires indépendants f Marrakch: plomberie, électricité, ménage, cuisine à domicile, coiffure, maquillage, esthétique, montage de meubles, jardinage, lavage auto, mécanique auto, soutien scolaire.\n\nT9der tzid f dakhl dyalek, tkhayar les missions 3la 7sab disponibilité dyalek. Tsjil gratuit, 0% commission. Ma chi contrat salarié, nta/nti indépendant(e) w les missions 3la 7sab talab.\n\nKayna application DIYA Pro f App Store w Google Play. T9der tsajjel directement f application. Ila bghiti tla9a m3a l’équipe dyalna f Marrakch, nhar 30 janvier 2027 f Boston Café, mn 10h l 18h. Formulaire facultatif: https://diya-services.com/prestataires.html#rencontre\n\nMarhba bikom !",
+      "datePosted": "2026-12-18",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Marrakech",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "DIYA Services"
+      }
+    }
+  },
+  {
     "id": "04e70c66-9745-4912-ba01-b03a8aa1f6dc",
     "publicationRequestId": "08fd86f2-ea01-49d2-8cd2-dbb5a916f2b0",
     "title": "assistante administrative",
