@@ -1,5 +1,61 @@
 [
   {
+    "id": "5d6937f7-7b2a-4a50-bc1f-b97f4e547a92",
+    "publicationRequestId": "4d104a4f-191a-4ebd-930b-5f962d41c731",
+    "title": "Coiffeur / Coiffeuse à domicile – Marrakech – DIYA Pro",
+    "company": "DIYA Services",
+    "companyInitials": "DS",
+    "companyColor": "#059669",
+    "city": "Marrakech",
+    "sector": "Artisanat",
+    "contractType": "Freelance",
+    "description": "Katdir coiffure f Marrakch? Coiffure, brushing w styling à domicile.\nDIYA Pro hiya application dyal services instantanés à domicile. Katwslk demandes dyal clients f Marrakch, nta/nti katkhter les missions li kaynasbok. Inscription b fabour, 0% commission, paiement cash direct men client. Missions freelance, machi contrat salarié, bla salaire fixe.\nMa tgoulich ma kaynach lkhedma ! Tsajjel f Di-ya Pro !\nTélécharge DIYA Pro ou chof https://diya-services.com",
+    "requirements": [
+      "Expérience en coiffure à domicile, matériel adapté. Disponible à Marrakech."
+    ],
+    "salary": null,
+    "contactEmail": "diya.services232@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-18",
+    "featured": false,
+    "sponsored": false,
+    "slug": "coiffeur-coiffeuse-a-domicile-marrakech-diya-pro-marrakech",
+    "country": "Maroc",
+    "contract_type": "Freelance",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-18",
+    "date_scraped": "2026-12-18T12:54:33.142Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Coiffeur / Coiffeuse à domicile – Marrakech – DIYA Pro – Mar",
+    "meta_description": "Offre emploi : Coiffeur / Coiffeuse à domicile – Marrakech – DIYA Pro chez DIYA Services à Marrakech. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Coiffeur / Coiffeuse à domicile – Marrakech – DIYA Pro chez DIYA Services — Marrakech",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Coiffeur / Coiffeuse à domicile – Marrakech – DIYA Pro",
+      "description": "Katdir coiffure f Marrakch? Coiffure, brushing w styling à domicile.\nDIYA Pro hiya application dyal services instantanés à domicile. Katwslk demandes dyal clients f Marrakch, nta/nti katkhter les missions li kaynasbok. Inscription b fabour, 0% commission, paiement cash direct men client. Missions freelance, machi contrat salarié, bla salaire fixe.\nMa tgoulich ma kaynach lkhedma ! Tsajjel f Di-ya Pro !\nTélécharge DIYA Pro ou chof https://diya-services.com",
+      "datePosted": "2026-12-18",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Marrakech",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "DIYA Services"
+      }
+    }
+  },
+  {
     "id": "4cd0c6d3-9ca6-4be1-b4c9-b7cc6da31165",
     "publicationRequestId": "e09560a5-90d1-467d-a9b6-554acfd08471",
     "title": "Esthéticien / Esthéticienne à domicile – Marrakech – DIYA Pro",
