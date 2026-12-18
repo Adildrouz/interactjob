@@ -1,5 +1,61 @@
 [
   {
+    "id": "caf2d0c8-0d28-40b8-8028-9d201ff07363",
+    "publicationRequestId": "453f2dd6-8e19-496d-a52f-5a5ed37209c6",
+    "title": "Mécanicien automobile indépendant – Marrakech – DIYA Pro",
+    "company": "DIYA Services",
+    "companyInitials": "DS",
+    "companyColor": "#059669",
+    "city": "Marrakech",
+    "sector": "Automobile",
+    "contractType": "Freelance",
+    "description": "Kenti mécanicien auto f Marrakch? Diagnostic w petites interventions mécaniques selon demande.\nDIYA Pro hiya application dyal services instantanés à domicile. Katwslk demandes dyal clients f Marrakch, nta/nti katkhter les missions li kaynasbok. Inscription b fabour, 0% commission, paiement cash direct men client. Missions freelance, machi contrat salarié, bla salaire fixe.\nMa tgoulich ma kaynach lkhedma ! Tsajjel f Di-ya Pro !\nTélécharge DIYA Pro ou chof https://diya-services.com",
+    "requirements": [
+      "Compétences en mécanique, outils professionnels et sécurité. Disponible à Marrakech."
+    ],
+    "salary": null,
+    "contactEmail": "diya.services232@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-18",
+    "featured": false,
+    "sponsored": false,
+    "slug": "mecanicien-automobile-independant-marrakech-diya-pro-marrakech",
+    "country": "Maroc",
+    "contract_type": "Freelance",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-18",
+    "date_scraped": "2026-12-18T12:53:47.679Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Mécanicien automobile indépendant – Marrakech – DIYA Pro – M",
+    "meta_description": "Offre emploi : Mécanicien automobile indépendant – Marrakech – DIYA Pro chez DIYA Services à Marrakech. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Mécanicien automobile indépendant – Marrakech – DIYA Pro chez DIYA Services — Marrakech",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Mécanicien automobile indépendant – Marrakech – DIYA Pro",
+      "description": "Kenti mécanicien auto f Marrakch? Diagnostic w petites interventions mécaniques selon demande.\nDIYA Pro hiya application dyal services instantanés à domicile. Katwslk demandes dyal clients f Marrakch, nta/nti katkhter les missions li kaynasbok. Inscription b fabour, 0% commission, paiement cash direct men client. Missions freelance, machi contrat salarié, bla salaire fixe.\nMa tgoulich ma kaynach lkhedma ! Tsajjel f Di-ya Pro !\nTélécharge DIYA Pro ou chof https://diya-services.com",
+      "datePosted": "2026-12-18",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Marrakech",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "DIYA Services"
+      }
+    }
+  },
+  {
     "id": "e55e3018-f7e0-4eb8-b6f8-fae058c4fd2d",
     "publicationRequestId": "35d5baad-cb82-4b38-8961-259c906647da",
     "title": "Jardinier indépendant – Marrakech – DIYA Pro",
