@@ -1,5 +1,61 @@
 [
   {
+    "id": "2a1385cd-fcdb-4edf-b193-789f6c8634cd",
+    "publicationRequestId": "fe050079-5192-4d99-8c84-f4b80b24d639",
+    "title": "Professeur de cours à domicile – Marrakech – DIYA Pro",
+    "company": "DIYA Services",
+    "companyInitials": "DS",
+    "companyColor": "#059669",
+    "city": "Marrakech",
+    "sector": "Éducation",
+    "contractType": "Freelance",
+    "description": "Kat9erri les cours f Marrakch? Cours particuliers w soutien scolaire à domicile.\nDIYA Pro hiya application dyal services instantanés à domicile. Katwslk demandes dyal clients f Marrakch, nta/nti katkhter les missions li kaynasbok. Inscription b fabour, 0% commission, paiement cash direct men client. Missions freelance, machi contrat salarié, bla salaire fixe.\nMa tgoulich ma kaynach lkhedma ! Tsajjel f Di-ya Pro !\nTélécharge DIYA Pro ou chof https://diya-services.com",
+    "requirements": [
+      "Compétences dans les matières enseignées, expérience et diplômes adaptés. Disponible à Marrakech."
+    ],
+    "salary": null,
+    "contactEmail": "diya.services232@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-18",
+    "featured": false,
+    "sponsored": false,
+    "slug": "professeur-de-cours-a-domicile-marrakech-diya-pro-marrakech",
+    "country": "Maroc",
+    "contract_type": "Freelance",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-18",
+    "date_scraped": "2026-12-18T12:54:08.398Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Professeur de cours à domicile – Marrakech – DIYA Pro – Marr",
+    "meta_description": "Offre emploi : Professeur de cours à domicile – Marrakech – DIYA Pro chez DIYA Services à Marrakech. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Professeur de cours à domicile – Marrakech – DIYA Pro chez DIYA Services — Marrakech",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Professeur de cours à domicile – Marrakech – DIYA Pro",
+      "description": "Kat9erri les cours f Marrakch? Cours particuliers w soutien scolaire à domicile.\nDIYA Pro hiya application dyal services instantanés à domicile. Katwslk demandes dyal clients f Marrakch, nta/nti katkhter les missions li kaynasbok. Inscription b fabour, 0% commission, paiement cash direct men client. Missions freelance, machi contrat salarié, bla salaire fixe.\nMa tgoulich ma kaynach lkhedma ! Tsajjel f Di-ya Pro !\nTélécharge DIYA Pro ou chof https://diya-services.com",
+      "datePosted": "2026-12-18",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Marrakech",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "DIYA Services"
+      }
+    }
+  },
+  {
     "id": "c592a28f-0a03-4881-b1bc-92fa6e7d7e04",
     "publicationRequestId": "674fa80a-ca98-439f-a2f0-9a32be5ed8ec",
     "title": "Monteur de meubles indépendant – Marrakech – DIYA Pro",
