@@ -1,5 +1,59 @@
 [
   {
+    "id": "f7dfab27-dcc5-47de-91a9-0e6f5d0e52df",
+    "publicationRequestId": "3ce9d6f4-5e09-4e02-920e-67708e3c459b",
+    "title": "conseiller cliente",
+    "company": "POLYCALL",
+    "companyInitials": "P",
+    "companyColor": "#D97706",
+    "city": "Fès",
+    "sector": "BPO",
+    "contractType": "CDI",
+    "description": "📢 NOUS RECRUTONS\n[RECRUTEMENT EN URGENCE].\n ---- +212656671027-----\n                 --------- FES ---------\n\nPour le compte de notre client, nous recrutons actuellement et en urgence des profils qualifiés.\n\nCONSEILLÈR(E) CLIENTÈLE – FRANÇAIS\n\nNous recherchons des talents qui maîtrisent parfaitement le français, aussi bien à l’écrit qu’à l’oral.\n\nVOTRE MISSION\n\nTraiter les demandes clients et apporter des solutions aux clients.\nRésoudre les problèmes et proposer des solutions.\nAssurer la qualité à distance des consultations.\nFidélisation.\nNOS PROJETS ACTUELS\n\n\n\n🏠 PROJET  : Assitance-DÉPANNAGE\n\nContrat CDI\nFormation rémunérée\nSalaire de base 3 500 DH\nAugmentation de 500 DH après 6 mois\n⭐ CE QUE NOUS OFFRONS (GLOBALEMENT)\nCDI\nEnvironnement international\nÉvolution de carrière\nPrimes de performance\n📞 CONTACT\n\nMerci de nous contacter directement au numéro WhatsApp :0656671027/\n. FES",
+    "requirements": [],
+    "salary": "3500",
+    "contactEmail": "ark.othman100@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-18",
+    "featured": false,
+    "sponsored": false,
+    "slug": "conseiller-cliente-fes",
+    "country": "Maroc",
+    "contract_type": "CDI",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-18",
+    "date_scraped": "2026-12-18T14:23:26.899Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "conseiller cliente – Fès",
+    "meta_description": "Offre emploi : conseiller cliente chez POLYCALL à Fès. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "conseiller cliente chez POLYCALL — Fès",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "conseiller cliente",
+      "description": "📢 NOUS RECRUTONS\n[RECRUTEMENT EN URGENCE].\n ---- +212656671027-----\n                 --------- FES ---------\n\nPour le compte de notre client, nous recrutons actuellement et en urgence des profils qualifiés.\n\nCONSEILLÈR(E) CLIENTÈLE – FRANÇAIS\n\nNous recherchons des talents qui maîtrisent parfaitement le français, aussi bien à l’écrit qu’à l’oral.\n\nVOTRE MISSION\n\nTraiter les demandes clients et apporter des solutions aux clients.\nRésoudre les problèmes et proposer des solutions.\nAssurer la qualité à distance des consultations.\nFidélisation.\nNOS PROJETS ACTUELS\n\n\n\n🏠 PROJET  : Assitance-DÉPANNAGE\n\nContrat CDI\nFormation rémunérée\nSalaire de base 3 500 DH\nAugmentation de 500 DH après 6 mois\n⭐ CE QUE NOUS OFFRONS (GLOBALEMENT)\nCDI\nEnvironnement international\nÉvolution de carrière\nPrimes de performance\n📞 CONTACT\n\nMerci de nous contacter directement au numéro WhatsApp :0656671027/\n. FES",
+      "datePosted": "2026-12-18",
+      "employmentType": "FULL_TIME",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Fès",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "POLYCALL"
+      }
+    }
+  },
+  {
     "id": "20967e3e-bd9c-44a0-ae05-58ffbf1d09f8",
     "publicationRequestId": "fe3294fa-ea55-4344-8142-1cc67b67274c",
     "title": "Plombier indépendant – Marrakech – DIYA Pro",
