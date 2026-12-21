@@ -1,5 +1,63 @@
 [
   {
+    "id": "a87eeb99-0aeb-43cf-953d-adf5cbb2aa34",
+    "publicationRequestId": "b358af27-5188-419c-a1b3-026929d7c771",
+    "title": "Commercial B2B indépendant (F/H) – Logiciel SaaS – Maroc",
+    "company": "ESN Pilot (Infra Cloud Services SARL)",
+    "companyInitials": "EP",
+    "companyColor": "#7C3AED",
+    "city": "Salé",
+    "sector": "Commerce",
+    "contractType": "Freelance",
+    "description": "Mission indépendante 100 % à distance, avec libre organisation de votre activité.\n\nVous développez les ventes d’ESN Pilot sur le marché marocain. Notre logiciel aide les entreprises de services numériques (ESN) à suivre leurs missions, à valider les comptes rendus d’activité et à facturer leurs clients.\n\nVous prospectez les ESN, identifiez leurs besoins et animez une démonstration adaptée à leurs projets. Vous répondez à leurs questions et les accompagnez jusqu’à la souscription d’un abonnement payant.\n\nPour chaque client que vous apportez, vous percevez 30 % de commission sur chaque paiement pendant les six premiers mois de son abonnement. Les trois premiers mois de la mission sont sans fixe. Ensuite, nous pourrons discuter d’une part fixe en fonction du nombre d’abonnements obtenus.\n\nPour postuler, présentez-vous en quelques lignes à job@esnpilot.com en indiquant « Commercial B2B – Maroc » dans l’objet.",
+    "requirements": [
+      "Savoir prospecter des entreprises et identifier leurs besoins.",
+      "Savoir présenter un logiciel en démonstration et répondre aux questions.",
+      "Assurer le suivi commercial jusqu’à la souscription."
+    ],
+    "salary": null,
+    "contactEmail": "job@esnpilot.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-21",
+    "featured": false,
+    "sponsored": false,
+    "slug": "commercial-b2b-independant-fh-logiciel-saas-maroc-sale",
+    "country": "Maroc",
+    "contract_type": "Freelance",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-21",
+    "date_scraped": "2026-12-21T17:01:23.888Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Commercial B2B indépendant (F/H) – Logiciel SaaS – Maroc – S",
+    "meta_description": "Offre emploi : Commercial B2B indépendant (F/H) – Logiciel SaaS – Maroc chez ESN Pilot (Infra Cloud Services SARL) à Salé. Candidatez maintenant sur Intera",
+    "linkedin_caption": "Commercial B2B indépendant (F/H) – Logiciel SaaS – Maroc chez ESN Pilot (Infra Cloud Services SARL) — Salé",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Commercial B2B indépendant (F/H) – Logiciel SaaS – Maroc",
+      "description": "Mission indépendante 100 % à distance, avec libre organisation de votre activité.\n\nVous développez les ventes d’ESN Pilot sur le marché marocain. Notre logiciel aide les entreprises de services numériques (ESN) à suivre leurs missions, à valider les comptes rendus d’activité et à facturer leurs clients.\n\nVous prospectez les ESN, identifiez leurs besoins et animez une démonstration adaptée à leurs projets. Vous répondez à leurs questions et les accompagnez jusqu’à la souscription d’un abonnement payant.\n\nPour chaque client que vous apportez, vous percevez 30 % de commission sur chaque paiement pendant les six premiers mois de son abonnement. Les trois premiers mois de la mission sont sans fixe. Ensuite, nous pourrons discuter d’une part fixe en fonction du nombre d’abonnements obtenus.\n\nPour postuler, présentez-vous en quelques lignes à job@esnpilot.com en indiquant « Commercial B2B – Maroc » dans l’objet.",
+      "datePosted": "2026-12-21",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Salé",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "ESN Pilot (Infra Cloud Services SARL)"
+      }
+    }
+  },
+  {
     "id": "f7dfab27-dcc5-47de-91a9-0e6f5d0e52df",
     "publicationRequestId": "3ce9d6f4-5e09-4e02-920e-67708e3c459b",
     "title": "conseiller cliente",
