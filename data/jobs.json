@@ -1,5 +1,69 @@
 [
   {
+    "id": "514ad0ed-e238-46c9-bf22-6100aacf078f",
+    "publicationRequestId": "f46f483e-2a2b-4165-9157-d4ea5717bc6b",
+    "title": "Développeur full stack (H/F) – Claude Code et Codex",
+    "company": "Klicky",
+    "companyInitials": "K",
+    "companyColor": "#1D4ED8",
+    "city": "Marrakech",
+    "sector": "IT",
+    "contractType": "Non précisé",
+    "description": "Temps plein · 3 postes · Marrakech, Maroc · Hybride entre notre bureau et le télétravail\nContrat à préciser · Salaire négociable selon votre expertise\n\nVous développez des fonctionnalités web de bout en bout, de l’interface à la base de données. Vous utilisez Claude Code et Codex pour explorer le dépôt, écrire du code et préparer les tests. Vous décidez des changements à garder et vous en vérifiez les effets.\n\nKlicky est une agence IA basée à Marrakech. Nous concevons des applications web et mobiles, des plateformes SaaS, des agents IA et des automatisations pour les entreprises.\n\nVos missions\n• Construire une interface web qui gère aussi les erreurs, les temps d’attente et les données manquantes.\n• Développer les API et les requêtes en base, puis contrôler côté serveur les droits de chaque utilisateur.\n• Relire les changements proposés par les agents de code, corriger les écarts et ajouter des tests de non-régression.",
+    "requirements": [
+      "Ce que vous savez faire",
+      "Tous niveaux d’expérience acceptés si vous pouvez présenter une réalisation convaincante.",
+      "• Suivre une requête du navigateur au serveur pour isoler la cause d’un bug.",
+      "• Donner à Claude Code et à Codex le contexte utile, préciser les fichiers concernés et définir le résultat attendu.",
+      "• Relire un diff Git et écrire un test qui échoue avant la correction et réussit après.",
+      "Pour postuler",
+      "Montrez-nous une fonctionnalité que vous avez livrée, avec une démo, un dépôt public ou des captures anonymisées. Expliquez votre contribution, une suggestion de Claude Code ou de Codex que vous avez corrigée et le test qui a permis de vérifier votre correction.",
+      "Ne partagez aucun élément confidentiel. CV facultatif.",
+      "Indiquez vos disponibilités et écrivez à contact@klicky.ma avec pour objet « Full stack IA »."
+    ],
+    "salary": null,
+    "contactEmail": "contact@klicky.ma",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-22",
+    "featured": false,
+    "sponsored": false,
+    "slug": "developpeur-full-stack-hf-claude-code-et-codex-marrakech",
+    "country": "Maroc",
+    "contract_type": "Non précisé",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-22",
+    "date_scraped": "2026-12-22T12:19:08.575Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Développeur full stack (H/F) – Claude Code et Codex – Marrak",
+    "meta_description": "Offre emploi : Développeur full stack (H/F) – Claude Code et Codex chez Klicky à Marrakech. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Développeur full stack (H/F) – Claude Code et Codex chez Klicky — Marrakech",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Développeur full stack (H/F) – Claude Code et Codex",
+      "description": "Temps plein · 3 postes · Marrakech, Maroc · Hybride entre notre bureau et le télétravail\nContrat à préciser · Salaire négociable selon votre expertise\n\nVous développez des fonctionnalités web de bout en bout, de l’interface à la base de données. Vous utilisez Claude Code et Codex pour explorer le dépôt, écrire du code et préparer les tests. Vous décidez des changements à garder et vous en vérifiez les effets.\n\nKlicky est une agence IA basée à Marrakech. Nous concevons des applications web et mobiles, des plateformes SaaS, des agents IA et des automatisations pour les entreprises.\n\nVos missions\n• Construire une interface web qui gère aussi les erreurs, les temps d’attente et les données manquantes.\n• Développer les API et les requêtes en base, puis contrôler côté serveur les droits de chaque utilisateur.\n• Relire les changements proposés par les agents de code, corriger les écarts et ajouter des tests de non-régression.",
+      "datePosted": "2026-12-22",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Marrakech",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Klicky"
+      }
+    }
+  },
+  {
     "id": "a87eeb99-0aeb-43cf-953d-adf5cbb2aa34",
     "publicationRequestId": "b358af27-5188-419c-a1b3-026929d7c771",
     "title": "Commercial B2B indépendant (F/H) – Logiciel SaaS – Maroc",
