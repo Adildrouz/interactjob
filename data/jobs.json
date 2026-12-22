@@ -1,5 +1,59 @@
 [
   {
+    "id": "4997f895-8cd9-4fcd-a9dc-f15132879a6f",
+    "publicationRequestId": "b32ada6b-6e4e-4f42-a465-9462fbc37120",
+    "title": "Posteur de clips vidéo (clipping) — télétravail",
+    "company": "NEMEZIX",
+    "companyInitials": "N",
+    "companyColor": "#7C3AED",
+    "city": "Casablanca",
+    "sector": "Marketing",
+    "contractType": "Freelance",
+    "description": "NEMEZIX est une agence de clipping vidéo : nous produisons et montons les formats courts (TikTok, Instagram Reels, YouTube Shorts, X).\n\nResponsabilités :\n• Vous recevez les clips prêts à publier.\n• Vous les publiez depuis les comptes de publication NEMEZIX, selon les règles indiquées.\n\nProfil :\n• 18 ans minimum.\n• Sérieux, régulier, à l'aise avec TikTok / Instagram / YouTube / X.\n• Aucune expérience de montage requise (NEMEZIX produit et monte les clips).\n• Une connexion internet et un téléphone ou un ordinateur suffisent.\n\nRémunération :\n• Rémunération au RPM, selon les performances de vos publications. Aucun revenu n'est garanti.\n• Inscription gratuite et détails : https://www.nemezixagency.com",
+    "requirements": [],
+    "salary": null,
+    "contactEmail": "contact@nemezixagency.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-22",
+    "featured": false,
+    "sponsored": false,
+    "slug": "posteur-de-clips-video-clipping-teletravail-casablanca",
+    "country": "Maroc",
+    "contract_type": "Freelance",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-22",
+    "date_scraped": "2026-12-22T12:19:20.228Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Posteur de clips vidéo (clipping) — télétravail – Casablanca",
+    "meta_description": "Offre emploi : Posteur de clips vidéo (clipping) — télétravail chez NEMEZIX à Casablanca. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Posteur de clips vidéo (clipping) — télétravail chez NEMEZIX — Casablanca",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Posteur de clips vidéo (clipping) — télétravail",
+      "description": "NEMEZIX est une agence de clipping vidéo : nous produisons et montons les formats courts (TikTok, Instagram Reels, YouTube Shorts, X).\n\nResponsabilités :\n• Vous recevez les clips prêts à publier.\n• Vous les publiez depuis les comptes de publication NEMEZIX, selon les règles indiquées.\n\nProfil :\n• 18 ans minimum.\n• Sérieux, régulier, à l'aise avec TikTok / Instagram / YouTube / X.\n• Aucune expérience de montage requise (NEMEZIX produit et monte les clips).\n• Une connexion internet et un téléphone ou un ordinateur suffisent.\n\nRémunération :\n• Rémunération au RPM, selon les performances de vos publications. Aucun revenu n'est garanti.\n• Inscription gratuite et détails : https://www.nemezixagency.com",
+      "datePosted": "2026-12-22",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Casablanca",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "NEMEZIX"
+      }
+    }
+  },
+  {
     "id": "514ad0ed-e238-46c9-bf22-6100aacf078f",
     "publicationRequestId": "f46f483e-2a2b-4165-9157-d4ea5717bc6b",
     "title": "Développeur full stack (H/F) – Claude Code et Codex",
