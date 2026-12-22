@@ -1,5 +1,68 @@
 [
   {
+    "id": "01a06920-67c7-4fba-8fa4-3f7cab8de93b",
+    "publicationRequestId": "4925e2fc-24da-4b25-9fbe-449c06eb096e",
+    "title": "Stagiaire Créateur(trice) de contenu digital",
+    "company": "webcap",
+    "companyInitials": "W",
+    "companyColor": "#065F46",
+    "city": "Rabat",
+    "sector": "Marketing",
+    "contractType": "Stage",
+    "description": "Offre de stage – Créateur(trice) de contenu digital\n\nNous sommes à la recherche d'un(e) stagiaire créatif(ve), dynamique et passionné(e) par l'univers du digital et des réseaux sociaux.\n\nMissions principales :\n\nParticiper à la création de contenus pour les réseaux sociaux.\n\nProposer des idées créatives pour les publications et les vidéos.\n\nParticiper à la réalisation et au montage de Reels.\n\nConcevoir des visuels et des carrousels.\n\nAssurer une veille sur les tendances des réseaux sociaux.\n\nProfil recherché :\n\nÉtudiant(e) en communication, marketing digital ou domaine similaire.\n\nBonne maîtrise de Canva.\n\nConnaissance de CapCut et des formats vidéo courts.\n\nCréativité, curiosité et sens de l'initiative.\n\nMotivation et envie d'apprendre.\n\nLieu : Rabat\nType : Stage",
+    "requirements": [
+      "Étudiant(e) en cours de formation universitaire ou en école supérieure.",
+      "Filière : Communication, Marketing digital, Audiovisuel ou métiers du digital.",
+      "Niveau : Bac+2, Bac+3 ou plus.",
+      "Intérêt pour la création de contenu et les réseaux sociaux.",
+      "Bonne maîtrise de Canva et connaissance de CapCut.",
+      "Créativité, autonomie et sens de l'initiative.",
+      "Motivation à apprendre et à participer à des projets concrets.",
+      "Des réalisations personnelles ou un portfolio seraient un plus."
+    ],
+    "salary": "1000/1500",
+    "contactEmail": "info@web-cap.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-22",
+    "featured": false,
+    "sponsored": false,
+    "slug": "stagiaire-createurtrice-de-contenu-digital-rabat",
+    "country": "Maroc",
+    "contract_type": "Stage",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-22",
+    "date_scraped": "2026-12-22T12:19:26.112Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Stagiaire Créateur(trice) de contenu digital – Rabat",
+    "meta_description": "Offre emploi : Stagiaire Créateur(trice) de contenu digital chez webcap à Rabat. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Stagiaire Créateur(trice) de contenu digital chez webcap — Rabat",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Stagiaire Créateur(trice) de contenu digital",
+      "description": "Offre de stage – Créateur(trice) de contenu digital\n\nNous sommes à la recherche d'un(e) stagiaire créatif(ve), dynamique et passionné(e) par l'univers du digital et des réseaux sociaux.\n\nMissions principales :\n\nParticiper à la création de contenus pour les réseaux sociaux.\n\nProposer des idées créatives pour les publications et les vidéos.\n\nParticiper à la réalisation et au montage de Reels.\n\nConcevoir des visuels et des carrousels.\n\nAssurer une veille sur les tendances des réseaux sociaux.\n\nProfil recherché :\n\nÉtudiant(e) en communication, marketing digital ou domaine similaire.\n\nBonne maîtrise de Canva.\n\nConnaissance de CapCut et des formats vidéo courts.\n\nCréativité, curiosité et sens de l'initiative.\n\nMotivation et envie d'apprendre.\n\nLieu : Rabat\nType : Stage",
+      "datePosted": "2026-12-22",
+      "employmentType": "INTERN",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Rabat",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "webcap"
+      }
+    }
+  },
+  {
     "id": "4997f895-8cd9-4fcd-a9dc-f15132879a6f",
     "publicationRequestId": "b32ada6b-6e4e-4f42-a465-9462fbc37120",
     "title": "Posteur de clips vidéo (clipping) — télétravail",
