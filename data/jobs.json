@@ -1,5 +1,66 @@
 [
   {
+    "id": "860df344-4f34-4a70-965e-bdfd6806c5a8",
+    "publicationRequestId": "5e0e2342-a546-4e6d-98f4-bb1937dc5c16",
+    "title": "Technico-commerciaux expérimentés (H/F) – Jardinerie haut de gamme",
+    "company": "CASABOTANICA",
+    "companyInitials": "C",
+    "companyColor": "#1D4ED8",
+    "city": "Rabat",
+    "sector": "Commerce",
+    "contractType": "Non précisé",
+    "description": "Une jardinerie haut de gamme située à Rabat – Dar Essalam recherche des technico-commerciaux expérimentés (H/F) pour renforcer son équipe de vente.\n\nMISSIONS\n• Accueillir, conseiller et accompagner une clientèle exigeante dans le choix des plantes d’intérieur et d’extérieur, des pots et des produits de jardinerie.\n• Développer les ventes, fidéliser la clientèle et assurer un service personnalisé de qualité.\n• Identifier les besoins des clients, proposer des solutions adaptées et assurer le suivi commercial.\n\nCANDIDATURE\nMerci d’adresser votre CV actualisé, avec votre numéro de GSM, à maha.benjelloun01@gmail.com en précisant « Technico-commercial – Rabat » dans l’objet du message.",
+    "requirements": [
+      "• Expérience confirmée en vente dans une jardinerie, pépinière ou entreprise horticole, idéalement 5 ans ou plus.",
+      "• Très bonne connaissance des végétaux et des produits de jardinerie.",
+      "• Excellente présentation professionnelle, sens du service et aisance relationnelle.",
+      "• Maîtrise du français et de l’arabe.",
+      "• Dynamisme, rigueur, esprit commercial et capacité à convaincre.",
+      "• Formation en horticulture, commerce ou technico-commercial appréciée."
+    ],
+    "salary": null,
+    "contactEmail": "maha.benjelloun01@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-24",
+    "featured": false,
+    "sponsored": false,
+    "slug": "technico-commerciaux-experimentes-hf-jardinerie-haut-de-gamme-rabat",
+    "country": "Maroc",
+    "contract_type": "Non précisé",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-24",
+    "date_scraped": "2026-12-24T13:53:28.134Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Technico-commerciaux expérimentés (H/F) – Jardinerie haut de",
+    "meta_description": "Offre emploi : Technico-commerciaux expérimentés (H/F) – Jardinerie haut de gamme chez CASABOTANICA à Rabat. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Technico-commerciaux expérimentés (H/F) – Jardinerie haut de gamme chez CASABOTANICA — Rabat",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Technico-commerciaux expérimentés (H/F) – Jardinerie haut de gamme",
+      "description": "Une jardinerie haut de gamme située à Rabat – Dar Essalam recherche des technico-commerciaux expérimentés (H/F) pour renforcer son équipe de vente.\n\nMISSIONS\n• Accueillir, conseiller et accompagner une clientèle exigeante dans le choix des plantes d’intérieur et d’extérieur, des pots et des produits de jardinerie.\n• Développer les ventes, fidéliser la clientèle et assurer un service personnalisé de qualité.\n• Identifier les besoins des clients, proposer des solutions adaptées et assurer le suivi commercial.\n\nCANDIDATURE\nMerci d’adresser votre CV actualisé, avec votre numéro de GSM, à maha.benjelloun01@gmail.com en précisant « Technico-commercial – Rabat » dans l’objet du message.",
+      "datePosted": "2026-12-24",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Rabat",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "CASABOTANICA"
+      }
+    }
+  },
+  {
     "id": "4f3ba8d2-071b-4f6e-ae5f-b235eb1ac585",
     "publicationRequestId": "0d8a027a-d920-4f57-adef-de65272e2381",
     "title": "Téléconseiller(ère)",
