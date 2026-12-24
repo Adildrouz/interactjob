@@ -1,5 +1,62 @@
 [
   {
+    "id": "4f3ba8d2-071b-4f6e-ae5f-b235eb1ac585",
+    "publicationRequestId": "0d8a027a-d920-4f57-adef-de65272e2381",
+    "title": "Téléconseiller(ère)",
+    "company": "MINE",
+    "companyInitials": "M",
+    "companyColor": "#1D4ED8",
+    "city": "Rabat",
+    "sector": "Télécoms",
+    "contractType": "CDI",
+    "description": "Description du poste : \n\nDans le cadre du développement de notre activité, nous recrutons des téléconseillers et téléconseillères motivés pour rejoindre notre équipe au sein de notre centre d’appel.\n\nMissions principales :\n\nAssurer les appels entrants et/ou sortants auprès des clients ou prospects. Présenter nos offres et services de manière claire et professionnelle. Conseiller, accompagner et répondre aux besoins des clients. Développer une relation client de qualité et assurer leur satisfaction. Atteindre les objectifs fixés par l’entreprise. Assurer le suivi des échanges et mettre à jour les informations clients. \n\nProfil recherché :\n\nBon niveau de français à l’oral. Excellentes capacités de communication et d’écoute. Dynamisme, sérieux et motivation. Esprit d’équipe et sens des responsabilités. Débutants et expérimentés acceptés. \n\nNous offrons :\n\nContrat CDI. Formation et accompagnement. Salaire motivant avec primes déplafonnées. Environnement de travail dynamique et professionnel. Possibilités d’évolution de carrière.",
+    "requirements": [
+      "Profil recherché :",
+      "Bon niveau de français à l’oral. Excellentes capacités de communication et d’écoute. Dynamisme, sérieux et motivation. Esprit d’équipe et sens des responsabilités. Débutants et expérimentés acceptés."
+    ],
+    "salary": "4000- 6000",
+    "contactEmail": "Recrutement.ressourceshumain@gmail.com.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-24",
+    "featured": false,
+    "sponsored": false,
+    "slug": "teleconseillerere-rabat",
+    "country": "Maroc",
+    "contract_type": "CDI",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-24",
+    "date_scraped": "2026-12-24T10:05:27.429Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Téléconseiller(ère) – Rabat",
+    "meta_description": "Offre emploi : Téléconseiller(ère) chez MINE à Rabat. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Téléconseiller(ère) chez MINE — Rabat",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Téléconseiller(ère)",
+      "description": "Description du poste : \n\nDans le cadre du développement de notre activité, nous recrutons des téléconseillers et téléconseillères motivés pour rejoindre notre équipe au sein de notre centre d’appel.\n\nMissions principales :\n\nAssurer les appels entrants et/ou sortants auprès des clients ou prospects. Présenter nos offres et services de manière claire et professionnelle. Conseiller, accompagner et répondre aux besoins des clients. Développer une relation client de qualité et assurer leur satisfaction. Atteindre les objectifs fixés par l’entreprise. Assurer le suivi des échanges et mettre à jour les informations clients. \n\nProfil recherché :\n\nBon niveau de français à l’oral. Excellentes capacités de communication et d’écoute. Dynamisme, sérieux et motivation. Esprit d’équipe et sens des responsabilités. Débutants et expérimentés acceptés. \n\nNous offrons :\n\nContrat CDI. Formation et accompagnement. Salaire motivant avec primes déplafonnées. Environnement de travail dynamique et professionnel. Possibilités d’évolution de carrière.",
+      "datePosted": "2026-12-24",
+      "employmentType": "FULL_TIME",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Rabat",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "MINE"
+      }
+    }
+  },
+  {
     "id": "84bd97ad-58bb-4896-bb1d-0154c2457c55",
     "publicationRequestId": "df7b5185-c0bf-43ac-a8a0-45fc8a6a95cf",
     "title": "Female Quran Teacher – Work From Home (Full-Time / Part-Time)",
