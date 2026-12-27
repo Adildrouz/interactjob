@@ -1,5 +1,61 @@
 [
   {
+    "id": "ed508133-c91a-43b3-8ece-d8a0cf987574",
+    "publicationRequestId": "440d1649-0149-4c56-82c2-3732278235af",
+    "title": "Téléconseiller commercial B2B (H/F)",
+    "company": "Media Motion",
+    "companyInitials": "MM",
+    "companyColor": "#7C2D12",
+    "city": "Casablanca",
+    "sector": "IT",
+    "contractType": "CDI",
+    "description": "Media Motion recrute un téléconseiller commercial B2B (H/F) pour WebManager, solution de gestion digitale destinée aux entreprises marocaines. Missions : prospecter les entreprises par téléphone, identifier leurs besoins, présenter WebManager, assurer le suivi commercial et conclure les ventes. CDI à temps plein, en présentiel à proximité de la gare Casa-Port, Casablanca. Salaire fixe de 4 000 DH net/mois + primes et commissions déplafonnées. Déclaration CNSS et couverture AMO. Prise de poste début janvier 2027. Envoyez votre CV à mediamotioncompany@gmail.com.",
+    "requirements": [
+      "Bonne maîtrise du français et de l’arabe. Expérience en centre d’appels, téléprospection ou télévente appréciée. Aisance relationnelle, dynamisme et sens commercial."
+    ],
+    "salary": "4 000 DH net/mois + primes et commissions déplafonnées",
+    "contactEmail": "mediamotioncompany@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-27",
+    "featured": false,
+    "sponsored": false,
+    "slug": "teleconseiller-commercial-b2b-hf-casablanca",
+    "country": "Maroc",
+    "contract_type": "CDI",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-27",
+    "date_scraped": "2026-12-27T09:33:48.340Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Téléconseiller commercial B2B (H/F) – Casablanca",
+    "meta_description": "Offre emploi : Téléconseiller commercial B2B (H/F) chez Media Motion à Casablanca. Candidatez maintenant sur InteractJob.ma.",
+    "linkedin_caption": "Téléconseiller commercial B2B (H/F) chez Media Motion — Casablanca",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Téléconseiller commercial B2B (H/F)",
+      "description": "Media Motion recrute un téléconseiller commercial B2B (H/F) pour WebManager, solution de gestion digitale destinée aux entreprises marocaines. Missions : prospecter les entreprises par téléphone, identifier leurs besoins, présenter WebManager, assurer le suivi commercial et conclure les ventes. CDI à temps plein, en présentiel à proximité de la gare Casa-Port, Casablanca. Salaire fixe de 4 000 DH net/mois + primes et commissions déplafonnées. Déclaration CNSS et couverture AMO. Prise de poste début janvier 2027. Envoyez votre CV à mediamotioncompany@gmail.com.",
+      "datePosted": "2026-12-27",
+      "employmentType": "FULL_TIME",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Casablanca",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Media Motion"
+      }
+    }
+  },
+  {
     "id": "83a0f62b-7b65-463d-bcea-46d7829c6fcb",
     "publicationRequestId": "cb776928-a698-4cee-8eff-b80a2a2aedf2",
     "title": "Candidature – Consultant IT Junior",
