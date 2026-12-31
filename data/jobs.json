@@ -1,5 +1,61 @@
 [
   {
+    "id": "5d42b226-c434-4585-84dc-d089564bc45f",
+    "publicationRequestId": "c4fc91e0-3860-43b1-9a1c-bf3a286df4b2",
+    "title": "Stage préembauche – Marketing digital & communication | Maison DIAZUR",
+    "company": "Maison DIAZUR",
+    "companyInitials": "MD",
+    "companyColor": "#065F46",
+    "city": "Casablanca",
+    "sector": "Marketing",
+    "contractType": "Stage",
+    "description": "Maison DIAZUR, bijouterie spécialisée dans les créations en or, diamants et pierres précieuses, recrute un(e) stagiaire en marketing digital et communication à Casablanca pour un stage de préembauche. Missions : créer des contenus photos et vidéos (Reels, montage, visuels), valoriser les bijoux, animer les réseaux sociaux (Instagram notamment), participer aux campagnes Meta Ads et au calendrier éditorial. Candidatures : envoyer CV et portfolio par WhatsApp au +212 656 359 338.",
+    "requirements": [
+      "Bac+2 ou Bac+3 en marketing, communication, digital ou domaine proche. Débutants acceptés avec un bon portfolio. Créativité, sens esthétique, autonomie, maîtrise des réseaux sociaux et outils de création de contenu."
+    ],
+    "salary": null,
+    "contactEmail": "Youssefsoussane0000@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-31",
+    "featured": false,
+    "sponsored": false,
+    "slug": "stage-preembauche-marketing-digital-communication-maison-diazur-casablanca",
+    "country": "Maroc",
+    "contract_type": "Stage",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-31",
+    "date_scraped": "2026-12-31T21:17:10.954Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Stage préembauche – Marketing digital & communication | Mais",
+    "meta_description": "Offre emploi : Stage préembauche – Marketing digital & communication | Maison DIAZUR chez Maison DIAZUR à Casablanca. Candidatez maintenant sur InteractJob",
+    "linkedin_caption": "Stage préembauche – Marketing digital & communication | Maison DIAZUR chez Maison DIAZUR — Casablanca",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Stage préembauche – Marketing digital & communication | Maison DIAZUR",
+      "description": "Maison DIAZUR, bijouterie spécialisée dans les créations en or, diamants et pierres précieuses, recrute un(e) stagiaire en marketing digital et communication à Casablanca pour un stage de préembauche. Missions : créer des contenus photos et vidéos (Reels, montage, visuels), valoriser les bijoux, animer les réseaux sociaux (Instagram notamment), participer aux campagnes Meta Ads et au calendrier éditorial. Candidatures : envoyer CV et portfolio par WhatsApp au +212 656 359 338.",
+      "datePosted": "2026-12-31",
+      "employmentType": "INTERN",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Casablanca",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Maison DIAZUR"
+      }
+    }
+  },
+  {
     "id": "a886dc3b-72c8-454d-aa77-fe84a05f391f",
     "publicationRequestId": "a69392d7-4ec7-4b25-ba39-3c4db97ef82c",
     "title": "Assistant commercial B2B (H/F) – Casablanca, La Gironde",
