@@ -1,5 +1,61 @@
 [
   {
+    "id": "3e81ae92-1074-43b4-b7e0-56d56bb2a885",
+    "publicationRequestId": "9ec28ed2-16e9-4422-b14a-12acdb0382a1",
+    "title": "Chargée de confirmation et de suivi des commandes e-commerce – Zenata",
+    "company": "Entreprise confidentielle",
+    "companyInitials": "EC",
+    "companyColor": "#7C2D12",
+    "city": "Mohammedia",
+    "sector": "Commerce",
+    "contractType": "Non précisé",
+    "description": "Une entreprise de vente en ligne recrute à Zenata pour assurer la confirmation et le suivi des commandes avec paiement à la livraison (COD).\n\nVos missions\n• Confirmer les commandes par téléphone et WhatsApp et vérifier les coordonnées de livraison.\n• Relancer les clients injoignables, répondre aux objections et conseiller les clients hésitants.\n• Suivre chaque commande jusqu’à la livraison et traiter les réclamations pour limiter les annulations et les retours.\n• Préparer chaque jour un bilan sur Excel des commandes confirmées, livrées et retournées.\n\nLieu de travail – Zenata, à proximité d’Aïn Harrouda, de Sidi Bernoussi et d’Anassi.\n\nPour postuler, envoyez votre CV à togsm20@gmail.com avec pour objet « Candidature – Confirmation et suivi des commandes – Zenata ».",
+    "requirements": [
+      "Expérience obligatoire en confirmation et suivi des commandes e-commerce avec paiement à la livraison. Maîtrise de la négociation, des techniques de vente et d’Excel. Aisance au téléphone en darija et en français. Sens de l’organisation, autonomie, ponctualité et goût du travail par objectifs."
+    ],
+    "salary": "Selon profil et expérience",
+    "contactEmail": "togsm20@gmail.com",
+    "source": "Direct",
+    "sourceUrl": null,
+    "postedAt": "2026-12-31",
+    "featured": false,
+    "sponsored": false,
+    "slug": "chargee-de-confirmation-et-de-suivi-des-commandes-e-commerce-zenata-mohammedia",
+    "country": "Maroc",
+    "contract_type": "Non précisé",
+    "source_site": "Direct",
+    "source_url": null,
+    "date_posted": "2026-12-31",
+    "date_scraped": "2026-12-31T11:07:25.035Z",
+    "date_expires": null,
+    "expired": false,
+    "manually_closed": false,
+    "hr_commentary": "",
+    "meta_title": "Chargée de confirmation et de suivi des commandes e-commerce",
+    "meta_description": "Offre emploi : Chargée de confirmation et de suivi des commandes e-commerce – Zenata chez Entreprise confidentielle à Mohammedia. Candidatez maintenant sur",
+    "linkedin_caption": "Chargée de confirmation et de suivi des commandes e-commerce – Zenata chez Entreprise confidentielle — Mohammedia",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Chargée de confirmation et de suivi des commandes e-commerce – Zenata",
+      "description": "Une entreprise de vente en ligne recrute à Zenata pour assurer la confirmation et le suivi des commandes avec paiement à la livraison (COD).\n\nVos missions\n• Confirmer les commandes par téléphone et WhatsApp et vérifier les coordonnées de livraison.\n• Relancer les clients injoignables, répondre aux objections et conseiller les clients hésitants.\n• Suivre chaque commande jusqu’à la livraison et traiter les réclamations pour limiter les annulations et les retours.\n• Préparer chaque jour un bilan sur Excel des commandes confirmées, livrées et retournées.\n\nLieu de travail – Zenata, à proximité d’Aïn Harrouda, de Sidi Bernoussi et d’Anassi.\n\nPour postuler, envoyez votre CV à togsm20@gmail.com avec pour objet « Candidature – Confirmation et suivi des commandes – Zenata ».",
+      "datePosted": "2026-12-31",
+      "employmentType": "OTHER",
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Mohammedia",
+          "addressCountry": "MA"
+        }
+      },
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Entreprise confidentielle"
+      }
+    }
+  },
+  {
     "id": "caa4846a-5dba-4616-ac2a-618d62080085",
     "publicationRequestId": "6b59b54c-ada1-4194-97cd-f9b42e2fd9c8",
     "title": "WE ARE HIRING!!! Stage en Ressources Humaines & Intelligence Artificielle (RH + IA) – Marrakech",
